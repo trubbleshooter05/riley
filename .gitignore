@@ -1,0 +1,27 @@
+# Node
+node_modules
+.next
+out
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vercel
+.vercel
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Sensitive source materials (keep out of git by default)
+*.pdf
+extracted_sources/
+answers.txt
+fathom.txt
