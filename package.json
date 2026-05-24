@@ -2,7 +2,7 @@
   "name": "riley-okr-site",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 3002",
     "build": "next build",
     "check:links": "node scripts/check-links.mjs",
     "start": "next start",
@@ -10,8 +10,8 @@
   },
   "dependencies": {
     "next": "^14.2.0",
-    "nextra": "^2.13.0",
-    "nextra-theme-docs": "^2.13.0",
+    "nextra": "^3.3.1",
+    "nextra-theme-docs": "^3.3.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   }

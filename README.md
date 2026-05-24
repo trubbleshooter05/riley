@@ -31,16 +31,19 @@ five workflows ship 20+ times. Flip to SaaS once activation is repeatable.
 
 ```bash
 npm install
-npm run dev
-```
-
-Then open [http://localhost:3000](http://localhost:3000).
-
-If port 3000 is taken, run on a custom port:
-
-```bash
 npm run dev -- -p 3002
 ```
+
+Then open [http://localhost:3002](http://localhost:3002).
+
+`npm run build` only compiles the site — it does **not** start a server.
+After a production build, serve it with:
+
+```bash
+npm run start -- -p 3002
+```
+
+Default port is 3000 if you omit `-p`.
 
 ## Validate
 
