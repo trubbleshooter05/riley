@@ -1,131 +1,77 @@
 # 02 90-Day Execution Plan
 
-## Month 1: Avatar + Problem ID
+Three phases. One purpose per phase. No phase-hopping.
 
-Objective:
+## Phase 1 — Validate (Weeks 1–3)
 
-**Find the exact salsa-business customer and confirm a painful, recurring, expensive problem.**
+Purpose: Confirm that 3–15 employee HVAC / plumbing / electrical owners
+**lose real dollars** to missed calls, slow web replies, or unsold
+estimates — and that ≥1 will pay you to fix it.
 
-Key Results:
+| Metric | Target by End of Phase 1 |
+|---|---|
+| Contractor leads listed | 200 |
+| Outreach messages sent | 150 |
+| Audit calls completed | 15 |
+| Rosetta quotes captured | 40 |
+| Verbal "yes, I'd pay" signals | 3 |
+| Paid pilots (any price) | 1 |
 
-| KR | Target |
-|---|---:|
-| Opportunity scoring complete | 100% |
-| Salsa/dance leads listed | 100 |
-| Interviews booked | 20 |
-| Interviews completed | 15 |
-| Rosetta Stone quotes captured | 50 |
-| Studio Profit Pro complaints documented | 25 |
-| Top painful workflow selected | 1 |
+Exit gate: Move to Phase 2 only after 1 paid pilot is running and at least
+3 audit-call notes name the **same leak** in the **same words**.
 
-Exact execution:
+If you do not hit the exit gate by end of Week 3, open
+[07 Focus Filter](/okr/07-focus-filter) — most likely fix is **switch trade**
+(e.g. HVAC → roofing), not switch niche.
 
-1. Pick the salsa instructor/studio owner as the first avatar.
-2. Make a list of every salsa instructor, studio owner, workshop host, and dance organizer you know.
-3. Add public leads from Instagram, Facebook groups, dance event pages, Reddit, Google Maps, and studio websites.
-4. Interview 15-20 people.
-5. Ask about booking, missed calls, follow-up, payments, reminders, no-shows, software, class attendance, and Studio Profit Pro.
-6. Copy their exact words into the Rosetta Stone.
-7. Do not pitch until the end of the interview unless they ask.
-8. At the end of Month 1, choose one problem only.
+## Phase 2 — Service Wedge (Weeks 4–8)
 
-Month 1 deliverables:
+Purpose: Run the fix manually for 3–10 shops. Charge $497–$997 setup +
+$199–$499/mo. The point is **proof and ops repeatability**, not gross
+margin.
 
-- 100-lead salsa list.
-- 15-20 interview notes.
-- 50 quote Rosetta Stone.
-- Problem ranking sheet.
-- One chosen avatar.
-- One chosen problem.
+| Metric | Target by End of Phase 2 |
+|---|---|
+| Paying shops | 3–5 |
+| MRR | $750–$2,000 |
+| Average install time | < 5 days |
+| Saved-revenue stories captured | 3 (with $ numbers) |
+| Manual SOPs documented | 5+ workflows |
 
-Decision rule:
+Exit gate: Move to Phase 3 only after **3 paying shops** are on the same
+core 5 workflows and you have **written SOPs** for each.
 
-Continue only if at least 8 of 15 people confirm the same pain and at least 3 say they would consider paying to fix it.
+## Phase 3 — Productize Toward SaaS (Weeks 9–12)
 
-## Month 2: Offer Creation + First Pilots
+Purpose: Replace the slowest 2 manual steps with software so onboarding
+drops from days to hours. Decide whether next quarter is SaaS-first or
+service-first.
 
-Objective:
+| Metric | Target by End of Phase 3 |
+|---|---|
+| Paying shops | 8–15 |
+| MRR | $2,000–$5,000 |
+| Onboarding time | < 1 day |
+| Self-serve features shipped | 2 (e.g. missed-call text-back config UI) |
+| Saved-revenue case studies published | 3 |
 
-**Turn the validated pain into a paid concierge automation offer.**
+Exit decision: Open [10 Service to SaaS](/okr/10-service-to-saas-transition)
+and pick the next quarter's path.
 
-Key Results:
+## Anti-Goals (do not chase these in 90 days)
 
-| KR | Target |
-|---|---:|
-| Mafia offer drafted | 1 |
-| Free sample/booster created | 1 |
-| Offer pitches | 10 |
-| Written yes/maybe responses | 5 |
-| Paid pilots/down payments | 1-3 |
-| Price tested | 2 price points |
-| Delivery checklist built | 1 |
+- Building a Jobber/Housecall Pro replacement.
+- Designing a logo, naming the company twice, redesigning the landing page.
+- More than one trade at a time (start with **one of**: HVAC, plumbing,
+  electrical).
+- Paid ads before 5 paying shops exist.
+- Hiring before MRR > $5,000.
 
-Recommended first offer:
+## Cadence
 
-> I will set up a simple booking and follow-up system that helps your salsa studio capture missed leads, follow up automatically, reduce no-shows, and see which students are falling through the cracks. We start with your current workflow, not a giant software switch.
-
-Starter pricing to test:
-
-- Option A: $500 setup + $300/month.
-- Option B: $1,000 setup + $500/month.
-- Option C: $1,500 setup + $750/month for studios with meaningful volume.
-
-Free booster:
-
-> Free 15-minute booking leak audit: I review your current booking/follow-up process and show you the 3 places students are slipping away.
-
-Month 2 deliverables:
-
-- One-page offer.
-- DM pitch script.
-- Discovery call script.
-- Booking leak audit template.
-- Pilot onboarding checklist.
-- First paid pilot.
-
-Decision rule:
-
-If fewer than 2 of 10 pitches lead to a sales call, revise the offer using customer language. Do not change niches yet.
-
-## Month 3: Traction + LADS + Service To SaaS
-
-Objective:
-
-**Create repeatable attention, sales, and delivery around the offer.**
-
-Key Results:
-
-| KR | Target |
-|---|---:|
-| Fish markets identified | 5-7 |
-| Content pieces published | 60 |
-| Leads captured | 300 |
-| Auditions/DM conversations | 75 |
-| Discovery calls | 25 |
-| Sales calls | 10 |
-| Paying pilots | 3-5 total |
-| Manual service steps documented | 5 |
-| First automation prototype | 1 |
-
-Exact execution:
-
-1. Publish 2 posts per day, 5 days/week, for 6 weeks.
-2. Do daily outbound to salsa instructors/studio owners.
-3. Run booking leak audits.
-4. Close 3-5 paid pilots.
-5. Deliver manually with lightweight tools.
-6. Track every repeated step.
-7. Build only the first automation that saves time or improves results for existing paying customers.
-
-Month 3 deliverables:
-
-- 60 content posts.
-- LADS tracker.
-- 3-5 customer case notes.
-- Service workflow map.
-- SaaS feature backlog ranked by repetition.
-- First mini automation.
-
-Decision rule:
-
-Move into SaaS only when at least 3 customers need the same workflow and you have delivered it manually at least 3 times.
+| Cadence | Where It Lives |
+|---|---|
+| Daily | [04 Daily Action System](/okr/04-daily-action-system) |
+| Weekly | [03 Weekly Execution System](/okr/03-weekly-execution-system) |
+| Phase change | [05 Phase-By-Phase Playbook](/okr/05-phase-by-phase-playbook) |
+| Scoring | [11 Execution Dashboard](/okr/11-execution-dashboard) |

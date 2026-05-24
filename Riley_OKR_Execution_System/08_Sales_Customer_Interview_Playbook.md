@@ -1,152 +1,153 @@
 # 08 Sales + Customer Interview Playbook
 
-## Interview Goal
+Outreach scripts, audit-call structure, what to ask, what to capture.
 
-Do not sell.
+## The Frame
 
-Your goal is to learn:
+You are **not** selling software. You are doing a **free 15-minute leak
+audit** for a contractor shop owner. That is the wedge that gets you
+booked. The pitch happens **after** they describe the leak in their
+own words.
 
-- Who has the pain.
-- How often it happens.
-- What it costs.
-- What they do now.
-- What they hate about current tools.
-- Whether they would pay to fix it.
+## Targeting (who to message)
 
-## Warm DM Template
+ICP filter — only message shops where you can verify ≥3 of:
 
-> Hey [Name], I'm doing a focused research sprint on how salsa instructors/studios handle booking, missed leads, follow-up, and student retention. I remember you're deep in this world, so your perspective would help a lot. I'm not selling anything right now. Could I ask you a few questions for 15 minutes this week?
+- HVAC, plumbing, or electrical
+- 3–15 employees (LinkedIn / "About Us" / Yelp staff count)
+- Already advertising (Google LSA, Yelp ads, Facebook ads, paid site)
+- Has a booking page or "Request Service" web form
+- Owner-led (you can find the owner's name)
 
-## Cold DM Template
+## Cold Outreach Scripts
 
-> Hey [Name], quick question. I'm researching how salsa studios handle booking and follow-up, especially when instructors are teaching and can't answer every inquiry. I'm trying to understand what's broken in the workflow before building anything. Would you be open to a 15-minute research call?
+### Phone (best channel)
 
-## Studio Profit Pro Specific DM
+> "Hey, is this [Owner First Name]? Greg here — quick non-sales question,
+> 60 seconds. I help shops like yours plug missed-call and follow-up
+> leaks. Can I do a free 15-min audit of your phone + web lead flow this
+> week? Worst case you get a one-page report. Yes or no, I'll respect
+> your time either way."
 
-> Hey [Name], I'm talking with salsa instructors/studios about the tools they use for booking, follow-up, and admin. A few people mentioned frustrations with Studio Profit Pro and manual booking. If you've dealt with that, could I ask you 5-6 questions? Not selling anything, just trying to understand the real workflow.
+### SMS (after a missed call from your number, with consent)
 
-## Follow-Up DM
+> "[First Name], Greg here. I help 3–15 person [HVAC] shops plug
+> missed-call + estimate follow-up leaks. Free 15-min audit this week —
+> you'll get a 1-page report either way. Want me to send a calendar
+> link?"
 
-> Hey [Name], just bumping this once. I'm trying to talk with 15 salsa/dance business owners this week about booking and follow-up problems. Even 10 minutes would help. Would [day/time] or [day/time] work?
+### IG / FB DM (worst channel but still works)
 
-## Interview Structure: 20 Minutes
+Personalize line 1 only.
 
-### 1. Context - 2 Minutes
+> "Saw the [recent Yelp / IG / website detail]. I help shops like yours
+> stop losing jobs to missed calls + slow follow-up. Free 15-min audit
+> this week, you get a 1-page report. Worth a look?"
 
-> Thanks for taking the time. I'm researching booking, follow-up, and admin problems for salsa instructors/studios. I'm not here to pitch. I'm trying to understand how it actually works today.
+### Email (cold, owner-direct)
 
-### 2. Current Workflow - 5 Minutes
+Subject: _Quick leak-audit for [Shop Name]?_
 
-Ask:
+Body:
 
-- How do new students usually contact you?
-- What happens after someone asks about a class/private/workshop?
-- How do they book?
-- How do they pay?
-- How do you remind them?
-- What software do you use?
+> Hi [First Name],
+>
+> I help 3–15 person HVAC shops plug 3 leaks: missed calls, slow web/LSA
+> replies, unsold estimates.
+>
+> Free 15-minute audit this week. You'll get a 1-page report either way —
+> what you're missing and roughly what it's costing.
+>
+> Worth a quick call? [calendar link]
+>
+> — Greg
 
-### 3. Pain - 6 Minutes
+## Follow-Up Cadence
 
-Ask:
+| Touch | Day | Channel | Message |
+|---|---|---|---|
+| 1 | 0 | Initial channel | Above |
+| 2 | +3 | Same channel | "Bump in case you missed — still down to a quick 15-min audit?" |
+| 3 | +7 | Different channel (e.g. email → SMS) | "Last try — happy to send the 1-page checklist for free if you'd rather DIY." |
+| 4 | +21 | Same as touch 1 | "Quarterly check — anything changed on phone / lead follow-up?" |
 
-- Where does the process break?
-- What do you hate doing manually?
-- When do students fall through the cracks?
-- Do you miss calls or messages while teaching?
-- What happens when you cannot respond quickly?
-- What have you tried to fix it?
+After touch 4 with no reply → mark dead and stop.
 
-### 4. Cost - 4 Minutes
+## Audit Call Structure (15–20 min)
 
-Ask:
+### 1. Frame (1 min)
 
-- How often does this happen?
-- How many students do you think you lose per month from this?
-- What is a new student worth to you?
-- How much time do you spend fixing admin issues each week?
-- If this were fixed, what would change?
+> "I'll spend 15 minutes asking how leads + calls flow through your shop,
+> then send you a 1-page report. No pitch unless you ask for one."
 
-### 5. Buying Signal - 3 Minutes
+### 2. The Leak Questions (10 min — use exact wording)
 
-Ask:
+- "Walk me through what happens when a call comes in at 7 PM on a
+  Tuesday."
+- "Roughly what % of inbound calls do you think your team actually
+  picks up?"
+- "When a Yelp / Google / Facebook lead form fills out, how long until
+  someone replies?"
+- "After you give an estimate, who follows up if the customer doesn't
+  book? When?"
+- "Last time you lost a job you should have won — what happened?"
+- "Roughly what's an average ticket on a [service call / install]?"
+- "If you closed one more of those a month, what would that be worth?"
 
-- If someone fixed this for you, what would it need to include?
-- Would you pay for that, or is it more of an annoyance?
-- What would be a no-brainer price?
-- If I built a simple version, would you want to see it?
+### 3. Mirror Back (2 min)
 
-## Discovery Call Structure
+> "Sounds like the biggest leak is [the one they emphasized] — costing
+> roughly [their $] a month. Did I hear that right?"
 
-Use this after they show interest.
+Wait. Let them correct or confirm. **Capture the exact phrasing.**
 
-1. Restate the problem.
-2. Confirm current workflow.
-3. Quantify cost.
-4. Confirm urgency.
-5. Explain the pilot.
-6. Ask for decision.
+### 4. The Soft Pitch (2 min, only if they confirm a leak)
 
-Script:
+> "There's a setup I run for shops your size that plugs that leak in
+> about 5 days on top of your Jobber. Want me to walk you through what
+> it does and what it costs, or do you just want the report?"
 
-> From what you told me, the issue is not that you need more random software. The issue is that students contact you, the follow-up is inconsistent, and some leads disappear before they book or pay. The pilot would map your current process, set up a simple capture/follow-up workflow, and give you a weekly report showing where leads are coming from and where they drop off. Does that solve the right problem?
+If "walk me through" → quick Phase 2 pitch.
+If "just the report" → send it, drop into the 21-day follow-up.
 
-## Sales Call Close
+### 5. Wrap (1 min)
 
-> The pilot is [price] setup and [monthly price]/month. We will start with [specific workflow], keep it simple, and review results weekly for the first month. If it is not useful, we stop. If it works, we keep improving it. Do you want to start this week?
+> "Two quick asks: (1) any other shop owner you trust who'd benefit from
+> the audit? (2) cool if I send the report by end of day tomorrow?"
 
-## Buying Signals
+## What To Capture (every call)
 
-Strong signals:
+In the Rosetta tracker:
 
-- They ask about price.
-- They ask how fast it can be set up.
-- They mention a current tool they dislike.
-- They quantify lost leads or admin time.
-- They ask if it integrates with what they use.
-- They introduce another decision maker.
-- They say "I need this" or "we have this exact problem."
+- Exact owner quote about the leak (verbatim, not paraphrased).
+- Stated $ impact per missed lead.
+- Stated $ impact per month.
+- Tool stack (FSM, phone, lead sources).
+- Willingness signal: 0 / 1 / 2 / 3.
+- Next action + date.
 
-Weak signals:
+## Buying Signals (mark these immediately)
 
-- "Sounds cool."
-- "Keep me posted."
-- "I would use that someday."
-- "Students might like that."
-- "Maybe if it were free."
+| Signal | Action |
+|---|---|
+| "Yeah, I'd pay for that." | Send pricing same day. |
+| "Send me your stuff." | Send 1-page report + pricing in same email. |
+| "How much is it?" | Quote Starter tier verbally. Send written follow-up. |
+| "I tried [GHL / Podium / NeverMissLead]." | Ask why they stopped. This is gold. |
+| Talked over you to vent for 5+ min | Real pain. Pilot candidate. |
 
-## How To Know If The Idea Is Real
+## Disqualifiers (drop and move on)
 
-The idea is real if:
+- 1–2 employees, < $200K/yr.
+- "We don't really do online — all referrals."
+- Multi-location / franchise (different sales cycle).
+- "Send me an email" with no engagement after touch 3.
 
-- 8 of 15 interviews mention the pain.
-- 5 people agree to see the offer.
-- 3 people take a second call.
-- 1-3 people pay or commit to a paid pilot.
-- The problem is tied to revenue, not convenience.
+## Daily Sales Output
 
-The idea is not real yet if:
-
-- People only compliment it.
-- Nobody wants a second call.
-- Nobody will discuss money.
-- Every person wants a different feature.
-- You have to explain the problem to them.
-
-## Objection Responses
-
-### "We already use software."
-
-> That makes sense. I'm not trying to replace your whole system first. I'm looking at the gaps around missed inquiries, follow-up, and where students drop off. What does your current tool still make annoying?
-
-### "I'm too busy."
-
-> That is exactly why I'm researching this. Would a 10-minute call be easier? I can ask only about your current booking workflow and where it breaks.
-
-### "Send me info."
-
-> Happy to. So I send the right thing, what is the biggest issue right now: missed leads, booking, follow-up, no-shows, payments, or software/admin?
-
-### "How much is it?"
-
-> For the pilot, I'm testing pricing based on the workflow size. Early range is $500-$1,500 setup and $300-$750/month. Before I quote it, I'd want to understand your current process so I don't overbuild.
+| Metric | Daily Floor |
+|---|---|
+| Outreach messages | 10 |
+| Follow-ups inside cadence | 3 |
+| Conversations (call or audit) | 1 |
+| Rosetta quotes captured | 1 |

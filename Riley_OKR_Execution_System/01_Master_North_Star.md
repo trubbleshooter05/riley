@@ -1,91 +1,56 @@
 # 01 Master North Star
 
-## Primary Objective
+The one sentence everything ladders up to.
 
-Build a solo, recurring-revenue business using AI, automation, and SaaS leverage that reaches:
+## The Sentence
 
-**$25,000 monthly recurring revenue within 18 months.**
+> **$10,000 MRR within 12 months** by selling a productized missed-call /
+> speed-to-lead / estimate follow-up service to HVAC, plumbing, and
+> electrical shops already paying for Jobber or Housecall Pro, then
+> flipping that service into self-serve SaaS.
 
-Recommended wedge:
+## What That Looks Like
 
-**Salsa instructor/studio booking and follow-up automation.**
+| Metric | 12-Month Target |
+|---|---|
+| MRR | $10,000 |
+| Paying shops | 50–100 (mix of $99–$299/mo) |
+| Average contract length | 6+ months |
+| Logo churn (monthly) | < 5% |
+| Owner referral rate | ≥ 30% of new pilots |
 
-Positioning:
+## Why This Niche
 
-> I help salsa instructors and dance studios stop losing students from missed calls, messy booking, weak follow-up, and clunky studio software.
+| Filter | Home Services Verdict |
+|---|---|
+| Pay for software today? | Yes — Jobber $39–169/mo, HCP $59–189/mo, GHL $97–800/mo |
+| One missed lead = real money? | Yes — $300–$1,500 per HVAC / plumbing job |
+| Pain is voiced publicly? | Yes — r/HVAC, r/Plumbing, FB blue-collar groups |
+| Owner decides alone? | Mostly yes (owner or spouse / office manager) |
+| Same product across customers? | Yes — same 3 leaks, same workflows |
+| Distribution that compounds? | SEO ("alternative to X"), trade groups, integrations |
 
-## 18-Month Targets
+## What This North Star is NOT
 
-| Target | Measurement |
-|---|---:|
-| MRR | $25,000 |
-| Customers | 15-30 paying accounts |
-| Average account value | $850-$1,700/month |
-| Monthly churn | Under 5% |
-| Founder hours | Under 30 hours/week by month 18 |
-| Delivery | 80% of recurring workflow automated |
-| Proof | 20 testimonials/case studies |
-| Audience | 5,000 highly relevant followers/email subscribers |
-| Sales pipeline | 300+ qualified salsa/dance business leads |
+- Not "build a Jobber competitor." That war is lost.
+- Not "another AI receptionist." Too crowded with no wedge.
+- Not "agency forever." Done-for-you is the wedge, **not the destination**.
+- Not "any small business." Specifically HVAC / plumbing / electrical shops
+  with 3–15 employees, already paying for FSM software, $300K–$3M/yr.
 
-## 18-Month Revenue Path
+## The Three Anchor Numbers
 
-| Time | Revenue Milestone | What Must Be True |
-|---|---:|---|
-| Day 30 | $0-$500 MRR | 15-20 interviews complete and problem confirmed |
-| Day 60 | $500-$2,000 MRR | First 1-2 paid pilots or paid setup projects |
-| Day 90 | $1,500-$5,000 MRR | 3-5 paying pilots, repeatable delivery workflow |
-| Month 6 | $5,000-$8,000 MRR | 8-12 customers, narrow offer, basic automation |
-| Month 9 | $10,000-$15,000 MRR | 15-20 customers, referral loop, outbound system |
-| Month 12 | $15,000-$20,000 MRR | SaaS-like dashboard/workflow replacing manual service |
-| Month 18 | $25,000 MRR | 15-30 customers, low churn, predictable sales process |
+If a week's work does not move at least one of these, it does not count:
 
-## First 90-Day Objective
+1. **Audit calls booked** (top of funnel).
+2. **Paying pilots running** (proof the wedge works).
+3. **Saved-revenue stories per pilot** (the only marketing asset that
+   matters).
 
-Validate and sell the first version of a salsa-industry automation offer.
+See the live values in [11 Execution Dashboard](/okr/11-execution-dashboard).
 
-## First 90-Day Key Results
+## Re-anchor Rule
 
-| Key Result | Target |
-|---|---:|
-| Prioritize business opportunities | 100% complete by Week 2 |
-| Book customer interviews | 20 booked |
-| Run customer interviews | 15 minimum, 20 ideal |
-| Process interviews | 15 minimum |
-| Rosetta Stone customer quotes | 50 direct quotes |
-| Identify avatars | 4 |
-| Draft mafia offer | 1 |
-| Pitch offer | 10 prospects |
-| Design free sample/booster | 1 |
-| Identify fish markets | 5-7 |
-| Publish content | 60 pieces |
-| Grow relevant audience | 500 followers or subscribers |
-| Leads captured | 300 minimum in 90 days |
-| Auditions/DM conversations | 75 minimum |
-| Discovery calls | 25 minimum |
-| Sales calls | 10 minimum |
-| Paying pilots | 3 minimum |
-| Service process documented | 100% |
-| Manual steps identified | 5 |
-
-## What Counts As Winning
-
-The first 90 days are successful if you have:
-
-1. One narrow audience.
-2. One repeated expensive problem.
-3. One offer people understand quickly.
-4. At least 3 paying customers or written commitments.
-5. A manual service workflow that can become software.
-
-## What Does Not Count
-
-These do not count as progress:
-
-- Buying tools.
-- Rewriting the idea list.
-- Building a dashboard nobody asked for.
-- Watching more startup videos.
-- Changing niches before 20 interviews.
-- Running ads before content outliers.
-- Creating a logo, brand, course, landing page, or full SaaS before validation.
+If you have spent a week without moving one of the three anchor numbers,
+open [07 Focus Filter](/okr/07-focus-filter) **before** you change the
+North Star.

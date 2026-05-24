@@ -1,56 +1,45 @@
-# Riley OKR Execution System
+# Riley OKR Execution System — Source Files
 
-Start here.
+Source-of-truth Markdown for the **home services missed-call / speed-to-lead
+/ estimate follow-up SaaS** execution OS.
 
-This folder turns the Riley mentor sessions into a simple execution system for one outcome:
+## The One-Paragraph Idea
 
-**Build a solo, recurring-revenue business to $25k MRR within 18 months.**
+A productized fix for the three places HVAC, plumbing, and electrical shops
+already on Jobber or Housecall Pro leak revenue:
 
-## Brutally Clear Recommendation
+1. Missed inbound call → SMS text-back within 60 seconds.
+2. Web / LSA / Yelp lead → reply within 2 minutes.
+3. Unsold estimate → Day 1 / 3 / 5 / 10 follow-up sequence.
 
-Focus first on:
+Start as a done-for-you service ($497–$997 setup + $199–$499/mo) for 3–15
+employee shops. Productize once 3+ pilots share the same 5 workflows. Flip
+to SaaS when onboarding compresses to < 1 day.
 
-**Salsa instructor/studio booking and follow-up automation.**
+## File Map
 
-Do not start with generic AI automation. Do not start with online dating, bald head shaving, Factor 75, or broad IT support. Those may become later experiments, but the first 90 days should stay locked on the salsa industry because it has the strongest combination of:
+| File | What It Is |
+|---|---|
+| `00_First_7_Days.md` | Day-by-day plan for Week 1 |
+| `01_Master_North_Star.md` | The single 12-month target |
+| `02_90_Day_Execution_Plan.md` | Three phases, three exit gates |
+| `03_Weekly_Execution_System.md` | Sunday setup + Friday review cadence |
+| `04_Daily_Action_System.md` | The 2-hour daily block, in order |
+| `05_Phase_By_Phase_Playbook.md` | Validate → Service → Productize → SaaS |
+| `06_Business_Opportunity_Analysis.md` | TAM, ICP, competition, pricing |
+| `07_Focus_Filter.md` | The 5-question test for new ideas |
+| `08_Sales_Customer_Interview_Playbook.md` | Outreach scripts + audit-call structure |
+| `09_Content_Traction_System.md` | Channels, topic bank, anti-patterns |
+| `10_Service_To_SaaS_Transition.md` | The 5 workflows, mapping manual → SaaS |
+| `11_Execution_Dashboard.md` | Anchor numbers + weekly scorecard |
+| `12_Source_Insights_From_Riley_Sessions.md` | Why this niche, why this wedge |
 
-- Existing personal access to high-level instructors.
-- A real named pain point: complaints around Studio Profit Pro and manual booking.
-- Clear business impact: instructors lose customers when they cannot answer calls or manage bookings during workshops.
-- Strong recurring revenue path: booking, lead follow-up, reminders, payments, reports, and retention workflows can become monthly software.
-- Fit with your strengths: organizing systems, O365/networking/help desk discipline, automation tools, technical leverage, and bringing people together.
+These `.md` files are mirrored into Nextra pages at `/pages/okr/*.mdx`.
+Edits to either side should be reflected in the other so the published
+site and the local docs stay in sync.
 
-## What To Do First
+## Editing Rule
 
-Today, before building anything:
-
-1. Open [11_Execution_Dashboard.md](11_Execution_Dashboard.md).
-2. Create the Week 1 scorecard.
-3. Write a list of 30 salsa instructors/studio owners you can reach.
-4. Send 10 interview DMs using the script in [08_Sales_Customer_Interview_Playbook.md](08_Sales_Customer_Interview_Playbook.md).
-5. Book 3 interviews.
-6. Do not build software yet.
-
-## Files
-
-- [00_First_7_Days.md](00_First_7_Days.md)
-- [01_Master_North_Star.md](01_Master_North_Star.md)
-- [02_90_Day_Execution_Plan.md](02_90_Day_Execution_Plan.md)
-- [03_Weekly_Execution_System.md](03_Weekly_Execution_System.md)
-- [04_Daily_Action_System.md](04_Daily_Action_System.md)
-- [05_Phase_By_Phase_Playbook.md](05_Phase_By_Phase_Playbook.md)
-- [06_Business_Opportunity_Analysis.md](06_Business_Opportunity_Analysis.md)
-- [07_Focus_Filter.md](07_Focus_Filter.md)
-- [08_Sales_Customer_Interview_Playbook.md](08_Sales_Customer_Interview_Playbook.md)
-- [09_Content_Traction_System.md](09_Content_Traction_System.md)
-- [10_Service_To_SaaS_Transition.md](10_Service_To_SaaS_Transition.md)
-- [11_Execution_Dashboard.md](11_Execution_Dashboard.md)
-- [12_Source_Insights_From_Riley_Sessions.md](12_Source_Insights_From_Riley_Sessions.md)
-
-## Non-Negotiable Rule
-
-For the first 30 days, the only valid progress is:
-
-**conversations, quotes, pains, offers, and commitments.**
-
-Building is allowed only after the dashboard says the problem is real.
+The published site reads from `pages/okr/*.mdx`. Treat the files in this
+folder as the human-readable mirror. When you change content, update the
+mdx file first and re-mirror.

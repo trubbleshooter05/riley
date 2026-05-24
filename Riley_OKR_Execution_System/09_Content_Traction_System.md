@@ -1,144 +1,94 @@
 # 09 Content + Traction System
 
-## Content Goal
+Content is only allowed **after** you have captured owner quotes. Until
+then, do not write. Do not record. Do not post.
 
-Content is not for fame.
+## The Rule
 
-Content should create:
+Every piece of content must answer one of three things:
 
-- DMs.
-- Interviews.
-- Discovery calls.
-- Trust.
-- Proof.
-- Outlier posts for future ads.
+1. A leak an owner described in their own words.
+2. A "saved revenue" story from a pilot.
+3. A comparison between current tools (Jobber, HCP, GHL, Podium) and the
+   wedge.
 
-## Posting Schedule
+No "thought leadership." No "5 mistakes contractors make." Only repeat what
+real owners said.
 
-For 90 days:
+## Channels (ranked)
 
-- Monday-Friday: 2 posts/day.
-- Saturday: 1 review/lesson post.
-- Sunday: no posting required, only plan next week.
+| Rank | Channel | Format | Cadence | Why |
+|---|---|---|---|---|
+| 1 | SEO long-form | "Alternative to X" + "How [trade] shops handle missed calls" | 1/week after Week 4 | Buyer intent, compounds |
+| 2 | Reddit (r/HVAC, r/Plumbing, r/electricians) | Helpful comment, no pitch | Daily 1 comment | Earns DM credibility |
+| 3 | LinkedIn (owner-targeted) | Pilot quote + $ saved | 2/week after pilot #1 | Decision makers scroll here |
+| 4 | YouTube short / Loom | 60-sec leak demo using a real shop's audit | 1/week after Phase 2 | Pre-sells the audit call |
+| 5 | Facebook contractor groups | Reply to "anyone use X?" threads | Opportunistic | Slow trust building |
+| 6 | Podcast / interview guest spots | Owner-of-the-week conversations | 1/month, Phase 3+ | Authority + backlinks |
 
-Minimum:
+## SEO Topic Bank (ship in order)
 
-- 60 posts in 90 days.
+1. "Alternative to Podium for HVAC shops on Jobber"
+2. "How HVAC shops on Jobber handle missed calls after hours"
+3. "What does a missed call actually cost a 5-truck plumbing shop"
+4. "Speed-to-lead on LSA leads: 60 seconds vs 6 hours"
+5. "Jobber + missed-call text-back: a 24-hour setup"
+6. "AccuLynx alternative for roofers tired of add-on fees" (Phase 3+)
+7. "Why GoHighLevel resellers burn out HVAC owners in 90 days"
+8. "Estimate follow-up that actually books the job (Day 1/3/5/10)"
+9. "[Pilot Shop Name] recovered $X in 30 days — here's exactly what we did"
 
-## Platforms
+Each post links to a free audit booking page.
 
-Primary:
+## Reddit / Forum Rule (no spam playbook)
 
-- LinkedIn for business-facing posts.
-- Instagram for salsa/dance network.
+- Comment only when the question is in your wedge.
+- Answer the question fully **without** mentioning your offer.
+- Sign with first name + city.
+- If someone DMs you for more, then and only then, mention the audit.
 
-Secondary:
+If you ever feel "pitchy," delete and walk away.
 
-- Facebook groups.
-- Reddit.
+## Distribution Funnel
 
-Do not try to master every platform at once.
+```
+Quote captured from audit call
+        |
+        v
+Turn into 1 SEO post + 1 LinkedIn post + 1 Reddit comment
+        |
+        v
+Each links to /free-audit booking page
+        |
+        v
+Audit call captures next quote
+        |
+        v
+Loop
+```
 
-## Content Pillars
+## What To Track
 
-### 1. Pain
+| Metric | Where |
+|---|---|
+| Posts shipped this week | [11 Execution Dashboard](/okr/11-execution-dashboard) |
+| Audits booked from content (attribution) | Audit call notes ("how did you hear about us?") |
+| Reddit comments that earned DMs | Rosetta tracker, channel = reddit |
+| SEO traffic to /free-audit | GA / Plausible (Phase 3) |
 
-Examples:
+## Content Anti-Patterns
 
-- "The most expensive lead is the one who messages while you're teaching and never gets a fast reply."
-- "If your studio relies on memory for follow-up, students are disappearing silently."
+| Pattern | Fix |
+|---|---|
+| Writing 5 posts before 1 audit call done | Delete. Send 10 messages. |
+| Vague "tips for contractors" | Replace with a verbatim quote. |
+| Building a blog before the offer is fixed | Phase 1 is outreach, not publishing. |
+| Twitter threads to other founders | You are not selling to founders. |
 
-### 2. Workflow Breakdowns
+## Trigger To Start Phase 2 Content
 
-Examples:
+- ≥ 5 captured owner quotes.
+- ≥ 1 saved-revenue story.
+- Offer fixed in writing.
 
-- "A simple salsa studio lead flow: inquiry -> reply -> class option -> booking -> reminder -> follow-up."
-- "Where booking systems fail instructors: the gap between interest and scheduled class."
-
-### 3. Customer Language
-
-Use Rosetta quotes.
-
-Examples:
-
-- "I can't answer calls while I'm in a workshop."
-- "I feel like I'm losing people before they even try a class."
-
-### 4. Mini Audits
-
-Examples:
-
-- "3 booking leaks I keep seeing on dance studio websites."
-- "If your class page does not answer these 5 questions, students hesitate."
-
-### 5. Build In Public
-
-Examples:
-
-- "I'm interviewing 15 salsa instructors this month. Early pattern: admin pain is not glamorous, but it is expensive."
-- "Today's lesson: most people do not need more software. They need fewer dropped leads."
-
-## Hooks
-
-Use these:
-
-- "Salsa instructors are not losing students because they can't teach."
-- "The booking problem is usually not the booking page."
-- "If a student messages you at 8pm and you reply tomorrow, the sale may already be gone."
-- "Studio software can manage admin and still fail at follow-up."
-- "Before building SaaS, I'm asking instructors where the current process breaks."
-- "A no-show is not just a no-show. It is a broken reminder system."
-- "The best automation is not flashy. It quietly saves the lead."
-- "If your follow-up lives in your head, your business has a leak."
-
-## Post Template
-
-Use this simple structure:
-
-1. Hook.
-2. Specific observation.
-3. Example.
-4. Question.
-
-Example:
-
-> Salsa instructors are not losing students because they can't teach.
->
-> They lose students in the gap between "I'm interested" and "I booked my first class."
->
-> That gap is usually messy: missed calls, delayed replies, scattered DMs, no reminders, no follow-up.
->
-> If you run a studio or teach privates, where do students usually fall through the cracks?
-
-## Testing Content Before Ads
-
-Do not run ads until:
-
-- You have 60 organic posts.
-- You know your best 3 hooks.
-- At least 3 posts create replies or DMs.
-- At least 1 post performs 2x your follower count or 2x your average.
-
-Outlier rule:
-
-An outlier is any post that gets:
-
-- 2x your normal impressions, or
-- 2x your follower count, or
-- 3+ buyer comments/DMs.
-
-## Weekly Content Review
-
-Every Saturday, record:
-
-- Posts published.
-- Best post.
-- Worst post.
-- DMs created.
-- Calls booked.
-- Topics that worked.
-- Topics to repeat.
-
-Decision:
-
-Repeat what gets conversations, not what gets vanity likes.
+Until all three are true, write zero content.

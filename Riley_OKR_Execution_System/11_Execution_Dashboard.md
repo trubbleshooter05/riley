@@ -1,117 +1,88 @@
 # 11 Execution Dashboard
 
-Copy this every week.
+The only page you must open every day. Numbers, not feelings.
 
-## Master OKR Dashboard
+## The Anchor Numbers
 
-| Objective | Key Result | Target | Current | Status |
-|---|---|---:|---:|---|
-| Phase 1: Avatar + Problem ID | Prioritize opportunities | 100% | 0% | Red |
-| Phase 1: Avatar + Problem ID | Book interviews | 20 | 0 | Red |
-| Phase 1: Avatar + Problem ID | Run interviews | 15 | 0 | Red |
-| Phase 1: Avatar + Problem ID | Process interviews | 15 | 0 | Red |
-| Phase 1: Avatar + Problem ID | Rosetta quotes | 50 | 0 | Red |
-| Phase 2: Offer Creation | Draft mafia offer | 1 | 0 | Red |
-| Phase 2: Offer Creation | Pitch offer | 10 | 0 | Red |
-| Phase 2: Offer Creation | Free booster | 1 | 0 | Red |
-| Phase 2: Offer Creation | Avatars identified | 4 | 0 | Red |
-| Phase 3: Traction | Fish markets | 7 | 0 | Red |
-| Phase 3: Traction | Content pieces | 60 | 0 | Red |
-| Phase 3: Traction | Relevant followers/subscribers | 500 | 0 | Red |
-| Phase 4: LADS | Leads | 300 | 0 | Red |
-| Phase 4: LADS | Auditions | 75 | 0 | Red |
-| Phase 4: LADS | Discoveries | 25 | 0 | Red |
-| Phase 4: LADS | Sales calls | 10 | 0 | Red |
-| Phase 4: LADS | Paying customers | 3 | 0 | Red |
-| Phase 5: Service to SaaS | Service process mapped | 100% | 0% | Red |
-| Phase 5: Service to SaaS | Manual steps identified | 5 | 0 | Red |
-| Phase 5: Service to SaaS | First automation | 1 | 0 | Red |
+| # | Metric | Why It Matters |
+|---|---|---|
+| 1 | Audit calls booked / completed | Top of funnel — no audits, no pilots |
+| 2 | Paying pilots running | Proof the wedge works |
+| 3 | Saved-revenue stories per pilot | The only marketing asset that retains |
 
-## Status Rules
+Everything else is a leading indicator for these three.
 
-Red:
+## Weekly Scorecard Template
 
-- Behind target.
-- No activity in 3 days.
-- Avoiding conversations.
+Copy this into your sheet every Sunday. Color green / yellow / red on
+Friday.
 
-Yellow:
+| Metric | Target | Actual | Color |
+|---|---|---|---|
+| New contractor leads | 25 | | |
+| Outreach messages sent | 50 | | |
+| Follow-ups inside cadence | 15 | | |
+| Conversations completed | 5 | | |
+| Audit calls completed | 3 | | |
+| Rosetta quotes captured | 5 | | |
+| "Yeah I'd pay" signals (level 3) | 1 | | |
+| New paying pilots | 1 (Phase 2+) | | |
+| MRR | + $199 (Phase 2+) | | |
+| Active pilot churn risk | 0 | | |
+| Saved-revenue stories logged | 1 (Phase 2+) | | |
+| Posts shipped from quotes | 1 (Phase 2+) | | |
 
-- Some activity, but pace is too slow.
-- Need a decision or follow-up.
+## Color Rules
 
-Green:
+- **Green** = hit or beat the target.
+- **Yellow** = within 50% of target.
+- **Red** = less than 50% of target.
 
-- On pace or complete.
-- Next step is obvious.
+If you see ≥3 yellows or ≥1 red, **next Monday's first block** is the one
+that scored worst. No exceptions.
 
-## Weekly Scorecard
+## Daily Mini-Dashboard
 
-Week:
+Update at end of each weekday:
 
-Dates:
+| Metric | Today |
+|---|---|
+| Leads added | |
+| Messages sent | |
+| Conversations | |
+| Quotes captured | |
+| One thing learned | |
 
-Main objective:
+If "one thing learned" is blank, the day did not produce data. Tomorrow
+needs more conversations, not more research.
 
-One number that matters:
+## Phase-Specific Override
 
-| KPI | Target | Actual | Status |
-|---|---:|---:|---|
-| New leads added | 25 | 0 | Red |
-| New DMs sent | 50 | 0 | Red |
-| Follow-ups sent | 25 | 0 | Red |
-| Interviews booked | 5 | 0 | Red |
-| Interviews completed | 3 | 0 | Red |
-| Rosetta quotes captured | 10 | 0 | Red |
-| Content posted | 5 | 0 | Red |
-| Discovery calls | 2 | 0 | Red |
-| Sales calls | 1 | 0 | Red |
-| Revenue collected | $0 | $0 | Red |
+| Phase | What To Watch Hardest |
+|---|---|
+| 1 — Validate | Audit calls completed + "yeah I'd pay" signals |
+| 2 — Service Wedge | Paying pilots + saved-revenue stories + onboarding time |
+| 3 — Productize | Onboarding hours per shop + self-serve features shipped |
 
-## Weekly Review Questions
+## Phase-Change Trigger Rules
 
-Answer every Saturday:
+Move forward only when **all** Phase exit gates are met (see
+[05 Phase-By-Phase Playbook](/okr/05-phase-by-phase-playbook)). Until
+then, this dashboard does not care how excited you feel.
 
-1. What moved the business forward this week?
-2. What number is weakest?
-3. What am I avoiding?
-4. Which channel produced the best conversations?
-5. Which exact customer phrase stood out?
-6. What did people ask to pay for?
-7. What should I stop doing next week?
-8. What is next week's one objective?
+## Drift Alarm
 
-## LADS Tracker
+If for **two weeks in a row** the dashboard shows:
 
-| Name | Segment | Source | Lead Pain | Stage | Last Touch | Next Action | Value |
-|---|---|---|---|---|---|---|---:|
-|  | Instructor | Warm network | Missed calls | Lead |  | Send DM |  |
-|  | Studio owner | Instagram | Booking/follow-up | Audition |  | Ask qualifier |  |
-|  | Workshop host | Referral | No-shows | Discovery |  | Book call |  |
+- 0 paying pilots growth, **AND**
+- 0 new "yeah I'd pay" signals, **AND**
+- A new niche keeps showing up in your notes
 
-Stages:
+Open [07 Focus Filter](/okr/07-focus-filter) immediately. Likely fix is
+**switch trade within home services** (HVAC → plumbing → electrical →
+roofing), not switch niche entirely.
 
-- Lead.
-- Audition.
-- Discovery.
-- Sales.
-- Customer.
-- Lost.
+## Rule
 
-## Rosetta Stone Tracker
-
-| Person | Exact Quote | Pain Category | Emotion | Possible Hook |
-|---|---|---|---|---|
-|  |  | Missed leads | Frustrated |  |
-
-## Interview Tracker
-
-| Person | Segment | Date | Problem Confirmed? | Willing To Pay? | Follow-Up |
-|---|---|---|---|---|---|
-|  |  |  | Yes/No | Yes/No |  |
-
-## Offer Test Tracker
-
-| Prospect | Offer Version | Price | Reaction | Next Step |
-|---|---|---:|---|---|
-|  | Booking leak audit + setup | $500 + $300/mo |  |  |
+You are not allowed to close this tab until at least one number was
+updated today.

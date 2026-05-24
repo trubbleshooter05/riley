@@ -1,91 +1,71 @@
 # 07 Focus Filter
 
-## The One-Idea Rule
+When a new idea shows up — niche, tool, feature, channel — it does **not**
+get to bypass the system. Run it through here first.
 
-For 90 days, one idea is allowed:
+## The Filter (5 questions)
 
-**Salsa instructor/studio booking and follow-up automation.**
+For any new idea, write down a yes/no answer. If you cannot answer in 60
+seconds, the answer is **no**.
 
-Every other idea goes into the parking lot.
+1. **Does it move one of the three anchor numbers** (audit calls, paying
+   pilots, saved-revenue stories) **this week**?
+2. **Does it fit inside the current phase** in
+   [05 Phase-By-Phase Playbook](/okr/05-phase-by-phase-playbook)?
+3. **Is it the simplest version of itself**, or am I scope-creeping?
+4. **Will I still want to do this in 7 days**, when the dopamine is gone?
+5. **Will I cut something else** to make room for it?
 
-## Pursue An Idea Only If It Passes All 7 Rules
+≥4 yes → allowed. < 4 yes → parking lot.
 
-1. I can reach 30 buyers this week.
-2. The buyer has money.
-3. The problem happens repeatedly.
-4. The problem costs time, money, missed leads, or stress.
-5. The buyer already uses a messy workaround or competitor tool.
-6. I can deliver a manual version within 7 days.
-7. The workflow could become software after 3 customers.
+## Parking Lot Rules
 
-If one answer is no, ignore it for now.
+- Every parked idea gets one line in the lot. Date, idea, why it failed
+  the filter.
+- Revisit the lot **only on Sunday** during
+  [03 Weekly Execution System](/okr/03-weekly-execution-system).
+- If an idea sits 4 Sundays in a row without escaping, delete it.
 
-## Ignore An Idea If
+## The Five Distractions Most Likely To Kill This
 
-- It requires a large audience before revenue.
-- It needs ads before validation.
-- It is interesting but has no buyer access.
-- It targets consumers with low willingness to pay.
-- It requires inventory, shipping, or physical product complexity.
-- It makes you build for weeks before asking for money.
-- It is mostly exciting because it is new.
+| Temptation | What's Really Happening | Override |
+|---|---|---|
+| "Let me add a second trade this week." | You are avoiding outreach pain. | Stay on one trade until Phase 2. |
+| "Maybe med spas / lawyers / dentists." | You are running from a hard week, not chasing a better niche. | Park. Return after 10 audit calls. |
+| "Let me redesign the landing page." | You have 0 paying shops. | Send 10 messages instead. |
+| "Let me build my own SaaS UI now." | Phase 2 hasn't started. | Run the fix manually first. |
+| "Let me try a new outreach channel." | The current channel hasn't been worked for 100 messages. | Hit 100 first. |
 
-## Anti-Overthinking Framework
+## Niche-Switch Override (read this carefully)
 
-When stuck, ask:
+You are **not** allowed to switch out of home services until:
 
-1. What is the next measurable number?
-2. Which person can I contact right now?
-3. What would prove or disprove this in 48 hours?
-4. Am I avoiding a conversation by researching?
-5. Did I already ask 15 people?
+- 30+ audit calls completed across at least 2 trades (e.g. HVAC + plumbing).
+- 0 trades produced any "yeah I'd pay" signal.
+- The Rosetta tracker shows ≤ 1 repeated leak phrase across all 30 calls.
 
-If you have not asked 15 people, the answer is:
+Anything less and the switch is panic, not data.
 
-**Go ask people.**
+## Trade-Switch Allowed (this is fine)
 
-## The 48-Hour Rule
+Switching **trade within home services** is allowed mid-Phase 1:
 
-Any new idea gets 48 hours only if it passes the 7 pursuit rules.
+- HVAC → plumbing → electrical → roofing.
+- Same wedge, same offer, just different lead list and a new vocabulary.
+- Do not switch trade more than once per week.
 
-During the 90-day sprint, the only allowed output of a new idea is:
+## When To Use This Page
 
-- Add it to parking lot.
-- Score it later.
-- Return to salsa execution.
+| Trigger | Use Filter? |
+|---|---|
+| New idea while eating | Yes |
+| New idea after a rough call | Yes (also: take a walk) |
+| New idea after reading a thread | Yes |
+| New idea from another founder | Yes |
+| Pivot to "real estate agents / med spas / lawyers" | Yes — always |
+| Naming the company | No, that is fine, just do not redo it |
 
-## What To Do When Stuck
+## The One Sentence
 
-Use this checklist:
-
-1. Open the dashboard.
-2. Find the lowest number.
-3. Do the action that increases that number.
-4. If interviews are low, send DMs.
-5. If quotes are low, run interviews.
-6. If offer responses are low, improve language from Rosetta Stone.
-7. If sales are low, book discovery calls.
-8. If delivery is slow, document repeated steps.
-9. If you want to pivot, wait until the weekly review.
-
-## Weekly Pivot Rule
-
-You may only discuss changing the idea during the weekly review.
-
-You may not pivot during:
-
-- A tired weekday night.
-- After one rejection.
-- After seeing a new SaaS trend.
-- After watching a startup video.
-- Before 15 interviews.
-
-## Parking Lot
-
-Use this format:
-
-| Idea | Why It Sounds Interesting | Buyer | Can I Reach 30? | Revisit Date |
-|---|---|---|---:|---|
-| Online dating | Strong expertise | Men struggling with dating | Maybe | After 90 days |
-| Bald head niche | Strong process | Bald men with skin issues | Maybe | After 90 days |
-| Factor 75 niche | Personal interest | Meal-prep users | Unknown | After 90 days |
+If a new idea does not move the three anchor numbers **this week**, it is
+not an idea — it is a distraction wearing a costume.

@@ -1,128 +1,100 @@
-# 12 Source Insights From Riley Sessions
+# 12 Source Insights — Why This Niche, Why This Wedge
 
-## Source Files Reviewed
+The raw evidence behind the SaaS direction. Read once. Re-read on Sunday
+if you start drifting.
 
-- `answers.txt`
-- `fathom.txt`
-- `transcript.pdf`
-- `summary_fireflies.pdf`
-- `Greg_Riley_Mentor_Full_Recreated_Report.pdf`
-- `stella1.pdf` via OCR
-- `stella2.pdf` via OCR
+## What The Research Said
 
-Extracted text was saved in `extracted_sources/`.
+### 1. Home service owners pay for FSM software but still bleed jobs
 
-## Repeated Themes
+- Jobber: $39–$169/mo per shop; 5-user shops average ~$169/mo.
+- Housecall Pro: $59–$189/mo; real cost reaches ~$750/mo with marketing
+  add-ons.
+- GoHighLevel: advertised $97/mo plan typically lands at $400–$1,700/mo
+  once SMS + AI + add-ons stack.
+- ServiceTitan: $3,000–$5,000/mo for 10-tech shops, who reportedly use
+  ~20% of the features.
 
-1. You want recurring revenue, not one-off freelancing.
-2. You want a one-person scalable business.
-3. You need structure more than more ideas.
-4. The current failure pattern is spinning wheels without validation.
-5. Riley's blueprint is built around customer conversations before building.
-6. Phase 1 is the hardest because it requires outreach and interviews.
-7. Customer language is the foundation of content, ads, and sales.
-8. Service comes before SaaS.
-9. AI and automation are leverage, but not the niche by themselves.
-10. You respond well to detailed, step-by-step systems.
+The shops with money are **already paying**. The wedge is not "give them
+software" — it is "stop the leaks the existing software ignores."
 
-## Hidden Strengths
+### 2. The phone is the unfixed leak
 
-- You value clarity and results.
-- You are willing to ask direct business questions, including pricing questions.
-- You are not afraid of due diligence.
-- You have strong operational/organizational instincts.
-- You have technical leverage through O365, networking, help desk, automation tools, and AI tools.
-- You have authentic niche knowledge: salsa/bachata, online dating, bald head care, Factor 75, IT/O365.
-- You can bring people together and build relationships.
-- You recognize when a process is "wishy washy" versus concrete.
+- 85% of callers who hit voicemail on the first attempt never call back.
+- Owners average 4–12 missed calls per workday (court / job site / lunch).
+- LSA leads sit 2–6 hours; 78% of callers move to the next contractor in
+  60 seconds.
 
-## Emotional Patterns
+A missed HVAC / plumbing job is $300–$1,500. One recovered job per month
+pays for a $199–$499/mo service tier.
 
-- You get frustrated by vague vendors and vague advice.
-- You are not scared of work, but you dislike unclear execution.
-- You want handholding at the beginning, then independence after you understand the system.
-- You are cautious around sales pressure.
-- You prefer to digest before making big decisions.
-- You feel most confident when the process is specific and measurable.
+### 3. Owners talk publicly about the pain
 
-## Recurring Business Ideas
+| Source | Pattern |
+|---|---|
+| r/HVAC, r/Plumbing, r/electricians | "How do you handle calls when you're on a job?" recurring monthly |
+| FB blue-collar groups | Active threads about Jobber pricing, missed calls, follow-up |
+| G2 / Capterra 1–2★ Jobber/HCP reviews | "Paying $X and still have to manually …" pattern |
+| "Alternative to Jobber" SEO | Consistent search demand, multiple ranking properties |
 
-- Salsa industry software/automation.
-- AI automation services.
-- SEO services/tools.
-- SaaS tools.
-- Online dating advice for men.
-- Bald head shaving/skin process.
-- Factor 75/meal niche.
-- IT/O365/networking support or automation.
+Public pain + active complaint surface = sales channel.
 
-## Recurring Pain Points
+## Why Home Services Over Other Verticals
 
-- Lack of focus.
-- Too many ideas.
-- No clear validation process.
-- Failed ads or unclear marketing.
-- Little to no recent revenue.
-- Support/onboarding would break if client volume doubled.
-- Most technical setup depends on you.
-- Repetitive work needs templates and systems.
-- Existing notes/processes exist but are not easy to execute from.
+| Niche | $/missed lead | Existing spend | Decision speed | Distribution | Verdict |
+|---|---|---|---|---|---|
+| Home services (HVAC/PMB/EL) | $300–$1,500 | $150–$500/mo | Days | Reddit, FB, SEO | **Best scale** |
+| Law firm intake | $15K–$45K | $50–$150/user | Weeks | Bar groups, Clio partners | Higher ACV, slower |
+| Med spa | $500–$5K | $500–$2K/mo combined | Weeks | FB groups, conferences | Highest spend, narrower TAM |
+| Roofing | $5K–$30K | $250+/mo + add-ons | Days | FB groups, trade shows | Strong Phase 3 expansion |
+| Real estate | Low–medium | $69–$499/user | Days but spammy | Saturated | Skip |
 
-## Opportunities You May Be Overlooking
+Home services wins on **scalability** (one product, many trades), not on
+$/customer.
 
-### 1. Studio Software Displacement Wedge
+## Why The Three-Leak Wedge Specifically
 
-Do not try to replace Studio Profit Pro immediately.
+| Leak | Solo tools that exist | Why bundling wins |
+|---|---|---|
+| Missed-call SMS text-back | NeverMissLead, LeadTruffle, RecoverFlow | Single-feature; we add web reply + estimate follow-up + Jobber/HCP integration |
+| Web / LSA / Yelp speed-to-lead | Mostly DIY Zapier / GHL | Owner won't build it; we ship preconfigured |
+| Estimate follow-up | Some FSM add-ons (Jobber Marketing $$$) | Bundled with the missed-call layer; reuses same contact + SMS infra |
 
-Start by fixing what users complain about:
+Bundling all three into a 24-hour install is the wedge that single-feature
+tools and bloated all-in-ones both miss.
 
-- Missed inquiries.
-- Manual booking.
-- Slow follow-up.
-- Lack of visibility.
+## Quotes That Anchor The Wedge
 
-This creates a wedge into the broader studio workflow.
+(Paraphrased from forum and review patterns — replace with verbatim from
+your own audit calls as Phase 1 progresses.)
 
-### 2. Booking Leak Audit
+> "If we miss a call at 7 PM, that's a $500 job. By morning they've already
+> booked the next guy on the list."
 
-This is the simplest free sample.
+> "Yeah we use Jobber. Phone? That's just my cell and whoever answers."
 
-It creates value without requiring software and naturally leads to paid setup.
+> "I keep meaning to follow up on estimates but I'm in trucks all day."
 
-### 3. AI Automation As Delivery Layer
+> "I paid for Podium for 3 months and turned it off — too much, too
+> expensive, didn't move the needle."
 
-AI should be invisible to the buyer.
+> "Don't sell me another CRM. Just stop my phone from costing me money."
 
-Sell:
+## Killing Criteria For This Whole Niche
 
-> More booked students and fewer missed leads.
+Park or kill **the SaaS direction entirely** only if:
 
-Not:
+- 30+ audit calls completed across HVAC + plumbing + electrical.
+- 0 trades show repeat language about a real $ leak.
+- 0 owners said "yeah I'd pay" at any price point.
 
-> AI automation workflows.
+Anything short of that = trade-switch or offer-rewrite, not niche-kill.
 
-### 4. Referral-Led Growth
+## What To Re-read When You Drift
 
-The salsa community is relationship-based.
-
-If one respected instructor likes the system, ask for:
-
-- 2 referrals.
-- A testimonial.
-- Permission to share anonymized before/after results.
-
-### 5. Technical Community Advantage
-
-Riley's community and your tools can help when the SaaS phase begins, but they should not distract from interviews and sales.
-
-## Core Diagnosis
-
-Your bottleneck is not intelligence, tools, or ideas.
-
-Your bottleneck is:
-
-**unvalidated execution spread across too many possible directions.**
-
-The fix is:
-
-**one avatar, one problem, one offer, one dashboard, one weekly review.**
+| If you are about to… | Re-read |
+|---|---|
+| Switch to a new niche | This page + [07 Focus Filter](/okr/07-focus-filter) |
+| Add a feature | [06 Opportunity Analysis](/okr/06-business-opportunity-analysis) (competition map) |
+| Rebuild the offer | [08 Sales + Customer Interviews](/okr/08-sales-customer-interview-playbook) |
+| Quit | [11 Execution Dashboard](/okr/11-execution-dashboard), find the weakest number, do the next action |

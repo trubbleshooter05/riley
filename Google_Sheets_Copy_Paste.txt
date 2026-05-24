@@ -1,0 +1,71 @@
+RILEY OKR — HOME SERVICES SaaS — GOOGLE SHEETS COPY-PASTE PACK
+
+Create one Google Sheet named: "HomeServices SaaS Tracker"
+Add the 8 tabs below by pasting the tab-separated header rows.
+
+==============================================================
+TAB 1: Leads
+==============================================================
+Date Added	Shop Name	Trade	Owner First Name	Owner Last Name	City + State	Phone	Email	IG/FB Handle	Website	FSM Tool	Employees	Source	Warm/Cold	ICP Fit	Notes
+
+==============================================================
+TAB 2: Outreach
+==============================================================
+Date	Shop	Channel	Touch #	Message Variant	Reply (Y/N)	Reply Sentiment	Next Action	Next Action Date
+
+==============================================================
+TAB 3: Audit Calls
+==============================================================
+Date	Shop	Owner	Duration (min)	Trade	Employees	FSM Tool	Top Leak (their words)	$/Missed Lead	$/Month Leak	Willingness (0-3)	Pitched (Y/N)	Next Action	Referrals Asked (Y/N)
+
+==============================================================
+TAB 4: Rosetta
+==============================================================
+Date	Shop	Owner	Exact Quote (verbatim)	Theme	Trade	Use Allowed (Y/N)
+
+==============================================================
+TAB 5: Top 3 Leaks
+==============================================================
+Leak	Count Heard	Top 3 Quotes (linked)	This Week's Move
+Missed Call			
+Slow Web Reply			
+Unsold Estimate			
+Other			
+
+==============================================================
+TAB 6: Pilots
+==============================================================
+Pilot #	Shop	Trade	Start Date	Setup Fee	Monthly	Onboarding Days	WF1 Missed-Call	WF2 Speed-to-Lead	WF3 Estimate F/U	WF4 Weekly Report	WF5 Compliance	Status	MRR	Saved Revenue Stories
+
+==============================================================
+TAB 7: Scorecard
+==============================================================
+Metric	Target	Actual	Color
+New contractor leads	25		
+Outreach messages sent	50		
+Follow-ups inside cadence	15		
+Conversations completed	5		
+Audit calls completed	3		
+Rosetta quotes captured	5		
+"Yeah I'd pay" signals (level 3)	1		
+New paying pilots	1 (Phase 2+)		
+MRR delta	+ $199 (Phase 2+)		
+Active pilot churn risk	0		
+Saved-revenue stories logged	1 (Phase 2+)		
+Posts shipped from quotes	1 (Phase 2+)		
+
+==============================================================
+TAB 8: Parking Lot
+==============================================================
+Date Added	New Idea	Why Parked	Revisit Sunday?
+
+==============================================================
+WEEKLY RULES
+==============================================================
+1. Sunday: set ONE objective + ONE number to move.
+2. Mon–Fri: minimum 5 leads, 10 messages, 1 conversation, 1 quote.
+3. Friday: color the scorecard. If >=3 yellows or >=1 red, Monday's first
+   block is the worst-scoring metric.
+4. New ideas: only reviewed on Sunday from Parking Lot.
+5. Trade-switch (HVAC -> plumbing -> electrical) allowed; niche-switch
+   (out of home services) requires 30+ audit calls of zero signal first.

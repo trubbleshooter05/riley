@@ -1,136 +1,77 @@
 # 04 Daily Action System
 
-## Daily Time Block
+The 2-hour weekday block. Run it in order. Do not rearrange.
 
-Minimum:
+## Block 1 — Lead Build (20 min)
 
-**2 hours per weekday.**
+- Add **5 new contractor leads** to the tracker.
+- Source rotation:
+  - Monday: Google Maps + Yelp ("HVAC near [city]")
+  - Tuesday: LSA-active shops (the ones showing in Google "Local Services")
+  - Wednesday: r/HVAC, r/Plumbing, r/electricians posters
+  - Thursday: Facebook contractor groups, Nextdoor recommendations
+  - Friday: Referrals from current pilots + last week's audit calls
+- Capture: shop name, owner name, tool stack guess (Jobber? HCP? "nothing"?),
+  city, phone, IG/FB.
 
-Ideal:
+## Block 2 — Outreach (40 min)
 
-**2 hours per weekday plus 3-4 hours Saturday.**
+- Send **10 outreach messages**. Mix:
+  - 6 cold (first touch)
+  - 3 follow-ups (no reply in 3+ days)
+  - 1 referral ask (to a current pilot or warm contact)
+- Use the audit-call script in
+  [08 Sales + Customer Interviews](/okr/08-sales-customer-interview-playbook).
+- Personalize the **first line only** (their tool, their city, a job they
+  posted). Body is the same every time.
 
-## Daily Order
+## Block 3 — Conversations (40 min)
 
-Do these in order.
+Whichever fits today:
 
-### 1. Dashboard Check - 10 Minutes
+- **Audit call** with a booked owner (15–25 min).
+- **Pilot check-in** with a paying shop (10–15 min, ask about leaks this
+  week).
+- **Follow-up phone call** to a hot lead.
 
-Open [11_Execution_Dashboard.md](11_Execution_Dashboard.md).
+If nothing is booked: cold call 5 shops from the lead list. Phone beats DM
+for contractors.
 
-Update:
+After each conversation:
 
-- Leads added.
-- DMs sent.
-- Follow-ups sent.
-- Interviews booked.
-- Interviews completed.
-- Quotes captured.
-- Content posted.
-- Sales calls booked.
-- Revenue.
+- Capture **1+ exact owner quote** into the Rosetta tracker.
+- Mark the leak (missed calls, slow web reply, unsold estimates, none).
+- Mark the willingness signal: 0 (no), 1 (mild interest), 2 (would pilot
+  free), 3 ("yeah I'd pay").
 
-Then write the one number that matters today.
+## Block 4 — Dashboard + Parking Lot (20 min)
 
-Example:
+- Update [11 Execution Dashboard](/okr/11-execution-dashboard).
+- Park any new ideas. Do not chase mid-day.
+- Write tomorrow's first action on a sticky note / one-line journal entry.
 
-> Today only matters if I book 2 interviews.
+## Daily Minimums (the floor)
 
-### 2. Outreach - 45 Minutes
-
-Send:
-
-- 10 new DMs, or
-- 5 new DMs plus 5 follow-ups, or
-- 10 comments in fish markets plus 5 DMs.
-
-Rule:
-
-Outreach happens before research, content, building, or tweaking.
-
-### 3. Conversations - 45 Minutes
-
-Do one of these:
-
-- Run an interview.
-- Follow up with a prospect.
-- Review an audit.
-- Book a discovery call.
-- Run a sales call.
-
-If no calls are booked, use this block to book calls.
-
-### 4. Rosetta Stone + Notes - 20 Minutes
-
-Capture exact phrases.
-
-Do not summarize too much. Copy the real words.
-
-Examples:
-
-- "I miss calls during workshops."
-- "The software is clunky."
-- "I have to do all the booking by hand."
-- "People fall through the cracks."
-
-### 5. Content Or Delivery - 30 Minutes
-
-If before Week 5:
-
-- Create one post from a customer quote.
-
-If after first customer:
-
-- Improve delivery for that customer.
-
-If no customer quote exists:
-
-- Do not make content. Go get conversations.
-
-## What Matters Most By Phase
-
-| Phase | Daily Priority |
+| Metric | Daily Floor |
 |---|---|
-| Phase 1 | Book and run interviews |
-| Phase 2 | Pitch the offer and get payment |
-| Phase 3 | Publish content and create conversations |
-| Phase 4 | Move people through LADS |
-| Phase 5 | Automate repeated manual steps |
+| New leads | 5 |
+| Outreach messages | 10 |
+| Conversations | 1 |
+| Captured quotes | 1 |
+| Dashboard updated | yes |
 
-## What Not To Waste Time On
+If the day is on fire, do **only** the floor. Skip everything else.
 
-Do not spend time on:
+## Daily Anti-Patterns
 
-- Logos.
-- Domain names.
-- Full websites.
-- SaaS architecture.
-- Ads.
-- More courses.
-- Rewriting the plan.
-- Testing 5 niches at once.
-- Perfect CRM setup.
-- Building before a buyer exists.
+| Pattern | Fix |
+|---|---|
+| 90 minutes in, 0 messages sent | Stop researching tools. Send 10 ugly messages now. |
+| You "almost" booked a call | Send the calendar link in the same message. |
+| You opened the landing page builder | Close it. Send 10 messages. |
+| You started reading about a new tool | Park in [07 Focus Filter](/okr/07-focus-filter). |
 
-## Daily Shutdown Checklist
+## End-of-Day Rule
 
-Before stopping:
-
-- Did I send at least 10 outreach messages?
-- Did I move one person closer to a conversation?
-- Did I capture customer language?
-- Did I update the dashboard?
-- Do I know tomorrow's first action?
-
-If any answer is no, fix that before ending the day.
-
-## Emergency Simple Day
-
-If you are tired, busy, or overthinking, do only this:
-
-1. Send 5 DMs.
-2. Follow up with 5 people.
-3. Add 5 leads to the tracker.
-4. Write tomorrow's first action.
-
-That keeps the chain alive.
+If the dashboard moved, the day worked. If it did not, tomorrow's first
+block is the one that did not move.
