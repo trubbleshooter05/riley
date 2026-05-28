@@ -1,125 +1,84 @@
-# Sheet Templates — Home Services SaaS Tracking
+# Sheet Templates — Day 3 Setup
 
-Drop these into Google Sheets / Notion. One tab each.
+Paste these into your **CardSnap Tracker** Google Sheet. Full headers are in
+`Google_Sheets_Copy_Paste.txt`.
 
-## Tab 1 — Leads
+## Tab Overview
 
-| Column | Notes |
+| Tab | Purpose |
 |---|---|
-| Date Added | YYYY-MM-DD |
-| Shop Name | |
-| Trade | HVAC / Plumbing / Electrical / Roofing |
-| Owner First Name | |
-| Owner Last Name | |
-| City + State | |
-| Phone | |
-| Email | |
-| IG / FB handle | |
-| Website | |
-| FSM Tool (guess) | Jobber / HCP / GHL / Nothing / Unknown |
-| Employees (guess) | 1–2 / 3–5 / 6–15 / 16+ |
-| Source | Google Maps / Yelp / LSA / Reddit / FB Group / Referral |
-| Warm / Cold | |
-| ICP Fit (Y/N) | |
-| Notes | |
+| Leads | Reddit users and threads with grading intent |
+| Outreach | Every reply, DM, and follow-up |
+| Conversations | Deep collector threads + scan/Pro outcomes |
+| Rosetta | Verbatim quotes for content |
+| Top 3 Pains | PSA 9 / fee regret / comp hunting frequency |
+| Pro Users | Paying customers and churn risk |
+| Scorecard | Weekly green/yellow/red metrics |
+| Parking Lot | Ideas that failed the Focus Filter |
 
-## Tab 2 — Outreach
+## Leads Tab — Column Guide
 
-| Column | Notes |
+| Column | What To Put |
 |---|---|
-| Date | |
-| Shop | (link to Leads row) |
-| Channel | Phone / SMS / Email / IG DM / FB DM |
-| Touch # | 1 / 2 / 3 / 4 |
-| Message Variant | A / B / C |
-| Reply (Y/N) | |
-| Reply Sentiment | + / 0 / – |
-| Next Action | |
-| Next Action Date | |
+| Date Added | Today |
+| Reddit/User Handle | u/username |
+| Post Link | Full Reddit URL |
+| Sport/Segment | Baseball, Pokémon, etc. |
+| Card (if known) | From their post |
+| Tools Used | eBay, CollX, spreadsheet, unknown |
+| Source | r/sportscards, Discord, show, referral |
+| Warm/Cold | Warm if they replied to you before |
+| ICP Fit | Y if hobby grader, N if slab buyer only |
+| Notes | Grading intent summary |
 
-## Tab 3 — Audit Calls
+## Outreach Tab — Column Guide
 
-| Column | Notes |
+| Column | What To Put |
 |---|---|
-| Date | |
-| Shop | |
-| Owner | |
-| Duration (min) | |
-| Trade | |
-| Employees | |
-| FSM Tool | |
-| Top Leak (their words) | |
-| Stated $ per missed lead | |
-| Stated $ per month leak | |
-| Willingness Signal (0–3) | |
-| Pitched? (Y/N) | |
-| Next Action | |
-| Referrals Asked? (Y/N) | |
+| Date | Send date |
+| User/Thread | u/name or thread title |
+| Channel | Reddit comment, Reddit DM, LinkedIn |
+| Touch # | 1, 2, 3, 4 |
+| Type | Helpful Reply, DM Follow-up, Scan Offer |
+| Reply (Y/N) | Did they respond? |
+| Reply Sentiment | Positive, neutral, hostile, none |
+| Next Action | Bump, offer scan, mark dead |
+| Next Action Date | When |
 
-## Tab 4 — Rosetta (verbatim quotes)
+## Conversations Tab — Column Guide
 
-| Column | Notes |
+| Column | What To Put |
 |---|---|
-| Date | |
-| Shop | |
-| Owner | |
-| Exact Quote (verbatim) | |
-| Theme | Missed Call / Slow Reply / Unsold Estimate / Tool Pain / Other |
-| Trade | |
-| Use Allowed? (anonymized) | Y/N |
+| Top Pain (their words) | Their phrase, not yours |
+| $/Bad Submit Est. | What they say one bad grade cost |
+| Willingness (0-3) | 0=no, 3="I'd pay for unlimited" |
+| Free Scan (Y/N) | Did they run CardSnap? |
+| Pro (Y/N) | Did they upgrade? |
 
-## Tab 5 — Top 3 Leaks (live)
+## Top 3 Pains Tab — Starting Themes
 
-| Leak | Count Heard | Top 3 Quotes (linked) | This Week's Move |
-|---|---|---|---|
-| Missed Call | | | |
-| Slow Web Reply | | | |
-| Unsold Estimate | | | |
-| Other | | | |
+1. **PSA 9 surprise** — priced off 10, got 9, lost money
+2. **Fee regret / blind submit** — mailed in without spread math
+3. **Comp hunting / spreadsheet fatigue** — manual eBay work every time
 
-## Tab 6 — Pilots
+Update counts every Friday from Rosetta.
 
-| Column | Notes |
+## Scorecard — Phase 1 Targets (Week 1)
+
+| Metric | Target |
 |---|---|
-| Pilot # | |
-| Shop | |
-| Trade | |
-| Start Date | |
-| Setup Fee | |
-| Monthly | |
-| Onboarding Days | |
-| Workflow #1 Live (Y/N) | Missed-call SMS |
-| Workflow #2 Live (Y/N) | Web/LSA speed-to-lead |
-| Workflow #3 Live (Y/N) | Estimate follow-up |
-| Workflow #4 Live (Y/N) | Weekly leak report |
-| Workflow #5 Live (Y/N) | Compliance / 10DLC |
-| Status | Active / At-Risk / Churned |
-| MRR | |
-| Saved Revenue Stories | (count) |
+| New collector leads | 25 |
+| Helpful touches | 50 |
+| Conversations completed | 5 |
+| Rosetta quotes | 5 |
+| Free scans from outreach | 10 |
 
-## Tab 7 — Scorecard (weekly)
+Phase 2+ adds Pro signups, MRR, GSC clicks, UGC shipped.
 
-Mirror of `pages/okr/11-execution-dashboard.mdx`:
+## Weekly Rules
 
-| Metric | Target | Actual | Color |
-|---|---|---|---|
-| New contractor leads | 25 | | |
-| Outreach messages sent | 50 | | |
-| Follow-ups inside cadence | 15 | | |
-| Conversations completed | 5 | | |
-| Audit calls completed | 3 | | |
-| Rosetta quotes captured | 5 | | |
-| "Yeah I'd pay" signals (level 3) | 1 | | |
-| New paying pilots | 1 (Phase 2+) | | |
-| MRR delta | + $199 (Phase 2+) | | |
-| Active pilot churn risk | 0 | | |
-| Saved-revenue stories logged | 1 (Phase 2+) | | |
-| Posts shipped from quotes | 1 (Phase 2+) | | |
-
-## Tab 8 — Parking Lot
-
-| Date Added | New Idea | Why Parked | Revisit Sunday? |
-|---|---|---|---|
-| | | | |
-
-Revisited only on Sunday. Sit 4 Sundays unused → delete.
+1. Sunday: one objective, one number.
+2. Mon–Fri: Daily 5 minimum.
+3. Friday: color scorecard.
+4. Segment-switch OK; niche-switch needs 30+ zero-signal conversations.
+5. MRR < $200 by Day 60 → kill rule on monthly tier rethink.

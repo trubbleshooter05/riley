@@ -5,104 +5,91 @@ Three phases, one purpose each, one exit gate each. You only need to know
 
 ## Phase 1 — Validate (Weeks 1–3)
 
-**Purpose:** Confirm the leak in writing, from 10+ owners, in their own
-words.
+**Purpose:** Confirm grading-regret pain in writing, from 10+ collectors, in
+their own words. Prove they will use CardSnap free before PSA submit.
 
 Daily inputs:
 
-- 5 leads, 10 messages, 1 conversation. See
+- 5 leads, 10 touches, 1 conversation. See
   [04 Daily Action System](/okr/04-daily-action-system).
 
 Specific moves:
 
-1. Pick ONE trade for Week 1 (recommend HVAC; plumbing #2; electrical #3).
+1. Pick ONE segment for Week 1 (recommend baseball/basketball on
+   r/sportscards; Pokémon #2; TCG #3).
 2. Build the lead list (target: 200 by end of Phase 1).
-3. Run audit calls using the script in
+3. Reply using scripts in
    [08 Sales + Customer Interviews](/okr/08-sales-customer-interview-playbook).
-4. On every call, ask the leak question:
-   _"Walk me through what happens when a call comes in at 7 PM on a
-   Tuesday."_
-5. Capture exact words. Repeat phrases are gold.
-6. After 5 calls, write a one-line offer:
-   _"I will install a 60-second missed-call text-back, a 2-minute web-lead
-   reply, and a 4-touch estimate follow-up sequence on top of your Jobber.
-   Money back in 30 days if it does not recover one job."_
-7. Pitch the offer to the next 5 callers.
+4. On every conversation, ask the grading question:
+   _"Walk me through the last card you sent to PSA. What did you expect vs
+   what you got back?"_
+5. Capture exact words. "PSA 9 killed it" and "wish I'd checked comps first"
+   are gold.
+6. After 5 conversations, refine your one-liner:
+   _"CardSnap shows raw vs PSA 9 vs PSA 10 math before you pay PSA fees.
+   Free tier, no photo needed."_
+7. Share getcardsnap.com only when they ask how to check ROI.
 
 Exit gate:
 
-- 10+ audit calls done.
-- ≥3 owners verbally said "yeah I'd pay."
-- ≥1 paid pilot signed (any price, even $99 setup).
+- 10+ collector conversations done.
+- ≥30 free scans driven from community outreach.
+- ≥5 Pro signups OR ≥10 collectors said they'd pay for unlimited.
 
 If you miss the gate by end of Week 3:
 
-- 0 of 10 said the leak costs them money → **wrong trade**. Switch HVAC →
-  plumbing or HVAC → roofing. Do **not** switch out of home services.
-- 3+ said the leak costs them money but **0 will pay** → narrow further
-  (e.g. 5–15 tech shops only) or rewrite the offer in their own words.
+- 0 of 10 said grading regret cost them money → **wrong segment**. Switch
+  sport/TCG. Do **not** switch out of card grading.
+- 3+ said the pain is real but **0 will use the tool** → narrow ICP (high-volume
+  submitters, breakers) or fix onboarding (first scan experience).
 - New idea wants to take over your brain → open
   [07 Focus Filter](/okr/07-focus-filter).
 
-## Phase 2 — Service Wedge (Weeks 4–8)
+## Phase 2 — Growth Scale (Weeks 4–8)
 
-**Purpose:** Run the fix manually for 3–5 shops. Prove the wedge before
-trying to ship software.
+**Purpose:** Repeat what converts. SEO + Reddit + UGC at volume.
 
 Specific moves:
 
-1. Bundle: $497–$997 setup + $199–$499/mo.
-2. Stack:
-   - Twilio / OpenPhone for the dedicated forwarding number.
-   - GoHighLevel **or** simple n8n / Make + a few SMS templates.
-   - Jobber / HCP integration via Zapier or native webhook.
-3. Onboarding SOP (write it during pilot #1):
-   - Day 0: Number provisioned, call forwarding wired, first SMS template
-     live.
-   - Day 1: Web form + LSA / Yelp lead reply automations live.
-   - Day 2: Estimate follow-up sequence pulled from Jobber/HCP estimate
-     events.
-   - Day 3: Owner walkthrough + dashboard handoff.
-   - Day 5: First "saved-revenue" story logged.
-4. Weekly: send each pilot a 5-line report showing missed calls
-   captured, web leads replied to, estimates re-engaged.
+1. Run `growth:intel` daily (or review its output). Ship top SEO pages.
+2. Reddit: 5–10 helpful replies/day on grading threads. Track which templates
+   earn DMs.
+3. UGC: run `ugc:daily` 3–5 days/week. Publish Shorts with
+   `#sportscards #psagrading #cardsnap`.
+4. LinkedIn: 2 posts/week using real collector quotes (pillar: PSA Grading ROI).
+5. Fix Pro conversion: paywall at scan 6, annual vs monthly test, scan packs
+   for occasional users.
 
 Exit gate:
 
-- 3+ paying shops on the same 5 core workflows.
-- Average onboarding ≤ 5 days.
-- Written SOPs for every workflow.
-- 3 saved-revenue stories with **dollar numbers**.
+- MRR ≥ $500.
+- 50+ Pro users.
+- Top 3 Reddit reply templates documented.
+- Top 3 SEO landing pages driving signups (check GA4 + GSC).
 
-If pilots churn early:
+If signups stall:
 
-- Always due to slow onboarding or no visible result in the first 2 weeks.
-  Fix onboarding first, marketing second.
+- Usually weak Reddit hooks or SEO pages that don't match intent. Fix copy
+  before adding features.
 
-## Phase 3 — Productize Toward SaaS (Weeks 9–12)
+## Phase 3 — Expand Segments (Weeks 9–12)
 
-**Purpose:** Compress onboarding from days to hours by shipping software
-where it actually matters.
+**Purpose:** Grow MRR by segment expansion and retention, not new product
+categories.
 
 Specific moves:
 
-1. Pick the 2 slowest manual steps in the SOP. Ship a tiny UI for each
-   (likely: SMS template editor + missed-call rules config).
-2. Stop manual lead enrichment — use the integration once, persist it.
-3. Build a 1-page "saved-revenue" dashboard the owner can log into.
-4. Start a Loom-based self-serve onboarding for shops below $499/mo.
-5. Decide the next quarter:
-   - **Service-first:** if margin is good and referrals are flowing, hire
-     a part-time ops person and keep scaling done-for-you.
-   - **SaaS-first:** if onboarding is genuinely sub-1-day and pilots are
-     activating without you, open
-     [10 Service to SaaS](/okr/10-service-to-saas-transition) and start
-     the cutover.
+1. Ship 3 segment landing pages (Pokémon, Yu-Gi-Oh, football) from SEO pipeline.
+2. Watchlist feature push for borderline cards (retention hook).
+3. Reduce churn: email/on-site nudge before Pro renewal with "cards you saved
+   from grading."
+4. Test breaker/LCS angle only if Phase 2 sports card motion is green.
+5. Decide next quarter path in
+   [10 Scale What Works](/okr/10-service-to-saas-transition).
 
 Exit decision (end of Day 90):
 
-- 8–15 paying shops.
-- $2K–$5K MRR.
+- 150+ Pro users OR $1,500+ MRR.
 - Quarter 2 path picked **on paper**.
 
 ## How To Use This Page

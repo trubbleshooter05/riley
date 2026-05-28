@@ -1,67 +1,84 @@
 # 09 Content + Traction System
 
-Content is only allowed **after** you have captured owner quotes. Until
-then, do not write. Do not record. Do not post.
+Content is only allowed **after** you have captured collector quotes. Until
+then, do not write posts from imagination. Reply on Reddit first.
 
 ## The Rule
 
 Every piece of content must answer one of three things:
 
-1. A leak an owner described in their own words.
-2. A "saved revenue" story from a pilot.
-3. A comparison between current tools (Jobber, HCP, GHL, Podium) and the
-   wedge.
+1. A pain a collector described in their own words.
+2. A "saved from grading" story (CardSnap verdict matched reality).
+3. A grading ROI lesson (PSA 9 downside, fee math, comp hunting).
 
-No "thought leadership." No "5 mistakes contractors make." Only repeat what
-real owners said.
+No generic "5 mistakes collectors make." Only repeat what real collectors said.
+
+## Content Pillars (CardSnap)
+
+| Pillar | Topic | Example |
+|---|---|---|
+| PSA Grading ROI | When to grade, when not to | "PSA 10 is not the whole story" |
+| Card Valuation Hacks | Spotting spread before fees | "Check PSA 9 before you mail in" |
+| CardSnap Case Studies | Real scan outcomes | "Almost paid $50 to learn PSA 9 exists" |
 
 ## Channels (ranked)
 
 | Rank | Channel | Format | Cadence | Why |
 |---|---|---|---|---|
-| 1 | SEO long-form | "Alternative to X" + "How [trade] shops handle missed calls" | 1/week after Week 4 | Buyer intent, compounds |
-| 2 | Reddit (r/HVAC, r/Plumbing, r/electricians) | Helpful comment, no pitch | Daily 1 comment | Earns DM credibility |
-| 3 | LinkedIn (owner-targeted) | Pilot quote + $ saved | 2/week after pilot #1 | Decision makers scroll here |
-| 4 | YouTube short / Loom | 60-sec leak demo using a real shop's audit | 1/week after Phase 2 | Pre-sells the audit call |
-| 5 | Facebook contractor groups | Reply to "anyone use X?" threads | Opportunistic | Slow trust building |
-| 6 | Podcast / interview guest spots | Owner-of-the-week conversations | 1/month, Phase 3+ | Authority + backlinks |
+| 1 | SEO (getcardsnap.com) | Grade-or-skip + "should I grade" pages | 3+/week (from growth intel) | Buyer intent, compounds |
+| 2 | r/sportscards | Helpful comment, link only when asked | Daily 5–10 replies | Earns DM credibility |
+| 3 | UGC Shorts / TikTok / Reels | 30–60 sec scan reveal | 3+/week (`ugc:daily`) | Hooks match search intent |
+| 4 | LinkedIn | Collector quote + ROI lesson | 2/week | Crossover audience |
+| 5 | YouTube | Weekly script from UGC pack | 1/week | Long-tail SEO support |
+| 6 | Reddit post (discussion) | "PSA 9 killed my upside" story | 1/month max | Inbound only if genuine |
 
 ## SEO Topic Bank (ship in order)
 
-1. "Alternative to Podium for HVAC shops on Jobber"
-2. "How HVAC shops on Jobber handle missed calls after hours"
-3. "What does a missed call actually cost a 5-truck plumbing shop"
-4. "Speed-to-lead on LSA leads: 60 seconds vs 6 hours"
-5. "Jobber + missed-call text-back: a 24-hour setup"
-6. "AccuLynx alternative for roofers tired of add-on fees" (Phase 3+)
-7. "Why GoHighLevel resellers burn out HVAC owners in 90 days"
-8. "Estimate follow-up that actually books the job (Day 1/3/5/10)"
-9. "[Pilot Shop Name] recovered $X in 30 days — here's exactly what we did"
+Run `npm run growth:intel` in the CardSnap repo for live priorities. Static
+starters:
 
-Each post links to a free audit booking page.
+1. "Should I grade my [player] card"
+2. "PSA 9 vs PSA 10 [card] — is grading worth it"
+3. "Sports card grading ROI calculator"
+4. "Raw vs PSA 10 [year] [set] value"
+5. "How much does PSA grading cost vs upside"
+6. "Grade or sell raw [sport] card"
+7. "CardSnap review — grading decision before PSA fees"
+8. "[Card] PSA population and grade odds"
 
-## Reddit / Forum Rule (no spam playbook)
+Each page CTA: **Try CardSnap free — see the ROI before you ship.**
 
-- Comment only when the question is in your wedge.
-- Answer the question fully **without** mentioning your offer.
-- Sign with first name + city.
-- If someone DMs you for more, then and only then, mention the audit.
+## Reddit Rule (no spam)
 
-If you ever feel "pitchy," delete and walk away.
+- Comment only when the question is grading ROI.
+- Answer fully **without** linking CardSnap.
+- If someone DMs or asks "what tool," then mention getcardsnap.com once.
+- Never post the same link twice in r/sportscards within 7 days.
+
+If you feel pitchy, delete and walk away.
+
+## UGC Hooks (from daily pack)
+
+- "I almost paid $25 to learn PSA 9 exists"
+- "PSA 10 comps looked insane — then I ran the PSA 9 math"
+- "Check before you grade"
+- "This card was a skip and I was about to submit blind"
+
+Hashtags: `#sportscards #cardcollector #cardsnap #psagrading #tradingcards`
 
 ## Distribution Funnel
 
 ```
-Quote captured from audit call
+Quote captured from Reddit / DM
         |
         v
-Turn into 1 SEO post + 1 LinkedIn post + 1 Reddit comment
+Turn into 1 SEO section + 1 LinkedIn post + 1 UGC script
         |
         v
-Each links to /free-audit booking page
+Each links to getcardsnap.com (SEO) or ends with verbal CTA (UGC)
         |
         v
-Audit call captures next quote
+Reply captures next quote
         |
         v
 Loop
@@ -71,24 +88,22 @@ Loop
 
 | Metric | Where |
 |---|---|
-| Posts shipped this week | [11 Execution Dashboard](/okr/11-execution-dashboard) |
-| Audits booked from content (attribution) | Audit call notes ("how did you hear about us?") |
-| Reddit comments that earned DMs | Rosetta tracker, channel = reddit |
-| SEO traffic to /free-audit | GA / Plausible (Phase 3) |
+| Replies posted this week | [11 Execution Dashboard](/okr/11-execution-dashboard) |
+| Pro signups from Reddit (ask "how'd you find us?") | Rosetta / Supabase notes |
+| GSC clicks + impressions | Friday metrics / GSC |
+| UGC videos shipped | UGC history JSON / dashboard |
 
 ## Content Anti-Patterns
 
 | Pattern | Fix |
 |---|---|
-| Writing 5 posts before 1 audit call done | Delete. Send 10 messages. |
-| Vague "tips for contractors" | Replace with a verbatim quote. |
-| Building a blog before the offer is fixed | Phase 1 is outreach, not publishing. |
-| Twitter threads to other founders | You are not selling to founders. |
+| Posting CardSnap link in every comment | Help 20 threads with zero links first |
+| Implying photo scan works | Text-based analysis only unless product ships it |
+| Chasing PSA 10 hype headlines | Lead with PSA 9 downside every time |
+| Writing SEO before 10 collector quotes | Quotes make copy convert; inventing doesn't |
 
-## Trigger To Start Phase 2 Content
+## Guardrails (from growth intel)
 
-- ≥ 5 captured owner quotes.
-- ≥ 1 saved-revenue story.
-- Offer fixed in writing.
-
-Until all three are true, write zero content.
+- Stay focused on grading ROI and honest price language.
+- Do not claim live price alerts or photo scanning unless built.
+- Do not spam r/sportscards with promotional posts.

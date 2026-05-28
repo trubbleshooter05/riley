@@ -4,45 +4,44 @@ The 2-hour weekday block. Run it in order. Do not rearrange.
 
 ## Block 1 — Lead Build (20 min)
 
-- Add **5 new contractor leads** to the tracker.
+- Add **5 new collector leads** to the tracker.
 - Source rotation:
-  - Monday: Google Maps + Yelp ("HVAC near [city]")
-  - Tuesday: LSA-active shops (the ones showing in Google "Local Services")
-  - Wednesday: r/HVAC, r/Plumbing, r/electricians posters
-  - Thursday: Facebook contractor groups, Nextdoor recommendations
-  - Friday: Referrals from current pilots + last week's audit calls
-- Capture: shop name, owner name, tool stack guess (Jobber? HCP? "nothing"?),
-  city, phone, IG/FB.
+  - Monday: r/sportscards new posts (grading intent)
+  - Tuesday: r/sportscards search ("PSA," "grade," "submit," "centering")
+  - Wednesday: r/PokeInvesting, r/basketballcards (segment test)
+  - Thursday: YouTube/TikTok comments on grading ROI videos
+  - Friday: Referrals from DMs + last week's conversations
+- Capture: Reddit username, post link, sport/card, tool guess (eBay only?
+  CollX? spreadsheet?), warm/cold.
 
 ## Block 2 — Outreach (40 min)
 
-- Send **10 outreach messages**. Mix:
-  - 6 cold (first touch)
-  - 3 follow-ups (no reply in 3+ days)
-  - 1 referral ask (to a current pilot or warm contact)
-- Use the audit-call script in
+- Post **10 helpful touches**. Mix:
+  - 6 fresh Reddit replies (no link unless asked)
+  - 3 follow-ups on threads you already commented on
+  - 1 DM to someone who engaged with your comment
+- Use templates in
   [08 Sales + Customer Interviews](/okr/08-sales-customer-interview-playbook).
-- Personalize the **first line only** (their tool, their city, a job they
-  posted). Body is the same every time.
+- Personalize the **first line only** (their card, their grade question,
+  their PSA result). Body framework stays the same.
 
 ## Block 3 — Conversations (40 min)
 
 Whichever fits today:
 
-- **Audit call** with a booked owner (15–25 min).
-- **Pilot check-in** with a paying shop (10–15 min, ask about leaks this
-  week).
-- **Follow-up phone call** to a hot lead.
+- **Reddit DM thread** with a collector who posted about grading (10–20 min).
+- **Free scan walkthrough** — offer to run their card on CardSnap and compare
+  to their gut (async is fine).
+- **Follow-up** on someone who tried free scans.
 
-If nothing is booked: cold call 5 shops from the lead list. Phone beats DM
-for contractors.
+If nothing is active: reply on 10 fresh grading threads instead.
 
 After each conversation:
 
-- Capture **1+ exact owner quote** into the Rosetta tracker.
-- Mark the leak (missed calls, slow web reply, unsold estimates, none).
-- Mark the willingness signal: 0 (no), 1 (mild interest), 2 (would pilot
-  free), 3 ("yeah I'd pay").
+- Capture **1+ exact collector quote** into the Rosetta tracker.
+- Mark the pain (PSA 9 surprise, fee regret, comp hunting, none).
+- Mark the willingness signal: 0 (no), 1 (mild interest), 2 (used free scan),
+  3 ("I'd pay for unlimited").
 
 ## Block 4 — Dashboard + Parking Lot (20 min)
 
@@ -55,7 +54,7 @@ After each conversation:
 | Metric | Daily Floor |
 |---|---|
 | New leads | 5 |
-| Outreach messages | 10 |
+| Helpful touches | 10 |
 | Conversations | 1 |
 | Captured quotes | 1 |
 | Dashboard updated | yes |
@@ -66,10 +65,10 @@ If the day is on fire, do **only** the floor. Skip everything else.
 
 | Pattern | Fix |
 |---|---|
-| 90 minutes in, 0 messages sent | Stop researching tools. Send 10 ugly messages now. |
-| You "almost" booked a call | Send the calendar link in the same message. |
-| You opened the landing page builder | Close it. Send 10 messages. |
-| You started reading about a new tool | Park in [07 Focus Filter](/okr/07-focus-filter). |
+| 90 minutes in, 0 replies posted | Stop reading threads. Post 10 helpful comments now. |
+| You dropped getcardsnap.com in every comment | Delete spammy ones. Help first for the next 20. |
+| You opened the landing page builder | Close it. Post 10 replies. |
+| You started researching a new card app | Park in [07 Focus Filter](/okr/07-focus-filter). |
 
 ## End-of-Day Rule
 

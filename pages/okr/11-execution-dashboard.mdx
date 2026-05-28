@@ -6,9 +6,9 @@ The only page you must open every day. Numbers, not feelings.
 
 | # | Metric | Why It Matters |
 |---|---|---|
-| 1 | Audit calls booked / completed | Top of funnel — no audits, no pilots |
-| 2 | Paying pilots running | Proof the wedge works |
-| 3 | Saved-revenue stories per pilot | The only marketing asset that retains |
+| 1 | Paid signups (Pro + packs) | Revenue proof |
+| 2 | Free analyses run | Top of funnel + SEO health |
+| 3 | Collector pain quotes captured | The only marketing asset that converts on Reddit |
 
 Everything else is a leading indicator for these three.
 
@@ -19,17 +19,17 @@ Friday.
 
 | Metric | Target | Actual | Color |
 |---|---|---|---|
-| New contractor leads | 25 | | |
-| Outreach messages sent | 50 | | |
+| New collector leads | 25 | | |
+| Helpful touches (replies/DMs) | 50 | | |
 | Follow-ups inside cadence | 15 | | |
 | Conversations completed | 5 | | |
-| Audit calls completed | 3 | | |
+| Free CardSnap scans (from outreach) | 10 | | |
 | Rosetta quotes captured | 5 | | |
-| "Yeah I'd pay" signals (level 3) | 1 | | |
-| New paying pilots | 1 (Phase 2+) | | |
-| MRR | + $199 (Phase 2+) | | |
-| Active pilot churn risk | 0 | | |
-| Saved-revenue stories logged | 1 (Phase 2+) | | |
+| Pro signups | 3 (Phase 2+) | | |
+| MRR | + $50 (Phase 2+) | | |
+| GSC clicks (week) | 200 (Phase 2+) | | |
+| UGC videos shipped | 2 (Phase 2+) | | |
+| Reddit replies that earned DMs | 3 | | |
 | Posts shipped from quotes | 1 (Phase 2+) | | |
 
 ## Color Rules
@@ -48,7 +48,7 @@ Update at end of each weekday:
 | Metric | Today |
 |---|---|
 | Leads added | |
-| Messages sent | |
+| Touches posted | |
 | Conversations | |
 | Quotes captured | |
 | One thing learned | |
@@ -60,9 +60,9 @@ needs more conversations, not more research.
 
 | Phase | What To Watch Hardest |
 |---|---|
-| 1 — Validate | Audit calls completed + "yeah I'd pay" signals |
-| 2 — Service Wedge | Paying pilots + saved-revenue stories + onboarding time |
-| 3 — Productize | Onboarding hours per shop + self-serve features shipped |
+| 1 — Validate | Conversations + free scans + grading-regret quotes |
+| 2 — Growth Scale | Pro signups + MRR + GSC clicks + Reddit DM rate |
+| 3 — Expand | MRR + churn + segment page performance |
 
 ## Phase-Change Trigger Rules
 
@@ -74,13 +74,18 @@ then, this dashboard does not care how excited you feel.
 
 If for **two weeks in a row** the dashboard shows:
 
-- 0 paying pilots growth, **AND**
-- 0 new "yeah I'd pay" signals, **AND**
+- 0 Pro signup growth, **AND**
+- 0 new grading-regret quotes, **AND**
 - A new niche keeps showing up in your notes
 
 Open [07 Focus Filter](/okr/07-focus-filter) immediately. Likely fix is
-**switch trade within home services** (HVAC → plumbing → electrical →
-roofing), not switch niche entirely.
+**switch segment within card grading** (sport → Pokémon → TCG), not
+switch product entirely.
+
+## Kill Rule Reminder
+
+Portfolio rule: if **MRR < $200 by Day 60**, kill monthly tier rethink before
+adding scope. Log it on the scorecard.
 
 ## Rule
 

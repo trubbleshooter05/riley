@@ -4,48 +4,52 @@ The one sentence everything ladders up to.
 
 ## The Sentence
 
-> **$10,000 MRR within 12 months** by selling a productized missed-call /
-> speed-to-lead / estimate follow-up service to HVAC, plumbing, and
-> electrical shops already paying for Jobber or Housecall Pro, then
-> flipping that service into self-serve SaaS.
+> **$10,000 MRR within 12 months** by making CardSnap the default
+> pre-grading check for hobby sports card collectors — organic SEO +
+> r/sportscards community + UGC — then expanding to adjacent segments
+> (TCG, breakers, LCS).
 
 ## What That Looks Like
 
 | Metric | 12-Month Target |
 |---|---|
 | MRR | $10,000 |
-| Paying shops | 50–100 (mix of $99–$299/mo) |
-| Average contract length | 6+ months |
-| Logo churn (monthly) | < 5% |
-| Owner referral rate | ≥ 30% of new pilots |
+| Paying Pro users | 800–1,000 (mix of $9.99/mo and $99/yr) |
+| Monthly analyses run | 50,000+ |
+| Organic search clicks (GSC) | 20,000+/mo |
+| Logo churn (monthly) | < 8% |
+| Collector referral rate | ≥ 20% of new Pro signups |
+
+## Kill Rule (from portfolio scoreboard)
+
+If **MRR < $200 by Day 60**, kill the monthly tier and rethink pricing or
+positioning before spending more on content.
 
 ## Why This Niche
 
-| Filter | Home Services Verdict |
+| Filter | CardSnap Verdict |
 |---|---|
-| Pay for software today? | Yes — Jobber $39–169/mo, HCP $59–189/mo, GHL $97–800/mo |
-| One missed lead = real money? | Yes — $300–$1,500 per HVAC / plumbing job |
-| Pain is voiced publicly? | Yes — r/HVAC, r/Plumbing, FB blue-collar groups |
-| Owner decides alone? | Mostly yes (owner or spouse / office manager) |
-| Same product across customers? | Yes — same 3 leaks, same workflows |
-| Distribution that compounds? | SEO ("alternative to X"), trade groups, integrations |
+| Pay for tools today? | Yes — PSA fees, CollX, Ludex, spreadsheets, comp subscriptions |
+| One bad grade = real money? | Yes — $25–$50+ per submission; PSA 9 can wipe PSA 10 upside |
+| Pain is voiced publicly? | Yes — r/sportscards grading threads daily |
+| Decision maker alone? | Yes — hobby collector decides in seconds before a show or mail-in |
+| Same product across customers? | Yes — same ROI math, same verdict framework |
+| Distribution that compounds? | SEO ("should I grade my card") + Reddit + UGC shorts |
 
 ## What This North Star is NOT
 
-- Not "build a Jobber competitor." That war is lost.
-- Not "another AI receptionist." Too crowded with no wedge.
-- Not "agency forever." Done-for-you is the wedge, **not the destination**.
-- Not "any small business." Specifically HVAC / plumbing / electrical shops
-  with 3–15 employees, already paying for FSM software, $300K–$3M/yr.
+- Not "build a PSA competitor." PSA owns grading. CardSnap sits **before** submission.
+- Not "photo AI grading." CardSnap is text + comps + ROI math today. Do not imply photo scan unless built.
+- Not "marketplace forever." CardSnap is a decision tool, not eBay.
+- Not "any collector app." Specifically hobby graders deciding PSA submit vs sell raw vs wait.
 
 ## The Three Anchor Numbers
 
 If a week's work does not move at least one of these, it does not count:
 
-1. **Audit calls booked** (top of funnel).
-2. **Paying pilots running** (proof the wedge works).
-3. **Saved-revenue stories per pilot** (the only marketing asset that
-   matters).
+1. **Paid signups** (Pro + scan packs).
+2. **Free analyses run** (top of funnel + SEO activation).
+3. **Collector pain quotes captured** (the only marketing asset that converts on Reddit).
 
 See the live values in [11 Execution Dashboard](/okr/11-execution-dashboard).
 

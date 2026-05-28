@@ -1,73 +1,81 @@
-# DM + Audit-Call Cheat Sheet — HVAC / Plumbing / Electrical
+# DM + Reddit Cheat Sheet — CardSnap
 
-Quick copy-paste pack for the home services missed-call / follow-up SaaS.
+Quick copy-paste pack for CardSnap growth on r/sportscards.
 See the full version at `/okr/08-sales-customer-interview-playbook` or in
 `Riley_OKR_Execution_System/08_Sales_Customer_Interview_Playbook.md`.
 
 ## ICP One-Liner
 
-> HVAC / plumbing / electrical shop, 3–15 employees, $300K–$3M/yr,
-> already paying for Jobber or Housecall Pro, owner answers the phone.
+> Hobby sports card collector who submits to PSA a few times a year, hunts eBay
+> comps, active on r/sportscards, decides grade vs raw vs wait before fees.
 
-## Cold DM / SMS (paste, edit line 1 only)
+## Reddit Reply (paste, edit card details)
 
-> Hey [First Name] — Greg here. I help 3–15 person [HVAC] shops plug
-> 3 leaks: missed calls, slow web/LSA replies, unsold estimates.
-> Free 15-min audit this week, you get a 1-page report either way.
-> Worth a quick call?
+> PSA 10 comps can lie. Run the PSA 9 scenario before you mail it in.
+>
+> Quick check:
+> 1. Recent raw sold (not listed).
+> 2. PSA 9 sold on this card (not just PSA 10).
+> 3. Subtract PSA fee + shipping (~$50 all-in).
+>
+> If PSA 10 upside after fees is thin vs raw, I'd sell raw or wait. Centering
+> looks like the swing on yours.
 
-## Cold Phone (60 seconds)
+## When They Ask For A Tool
 
-> "Hey, is this [First Name]? Greg here — quick non-sales question.
-> I help shops like yours plug missed-call and follow-up leaks.
-> Can I run a free 15-min audit on your phone and web lead flow this
-> week? Worst case you get a 1-page report. Yes or no, I'll respect
-> your time."
+> I use CardSnap for raw vs 9 vs 10 math before I submit. Text input, shows
+> grade or skip. Free tier at getcardsnap.com. Saves me spreadsheet time.
+
+## DM Opener (after they engaged on your comment)
+
+> Hey — saw your reply on the [card] thread. Did you end up grading or selling
+> raw? Curious if PSA 9 math matched what happened.
 
 ## Follow-Up Cadence
 
 | Touch | Day | Channel |
 |---|---|---|
-| 1 | 0 | Initial channel |
-| 2 | +3 | Same channel |
-| 3 | +7 | Different channel |
-| 4 | +21 | Same as touch 1 |
+| 1 | 0 | Reddit comment (helpful, no link) |
+| 2 | +1 | DM if they replied |
+| 3 | +4 | Offer free scan walkthrough |
+| 4 | +14 | Check-in |
 
 After touch 4 with no reply → mark dead.
 
-## The Leak Questions (memorize)
+## The Grading Questions (memorize)
 
-1. Walk me through what happens when a call comes in at 7 PM on a Tuesday.
-2. Roughly what % of inbound calls does your team actually pick up?
-3. When a Yelp / Google / Facebook lead form fills out, how long until
-   someone replies?
-4. After you give an estimate, who follows up if they don't book? When?
-5. Last time you lost a job you should have won — what happened?
-6. Roughly what's an average ticket on a service call / install?
-7. If you closed one more of those a month, what would that be worth?
+1. Walk me through the last card you sent to PSA. Expect vs result?
+2. Do you check PSA 9 comps or mostly PSA 10?
+3. Roughly how much did fees + shipping run?
+4. Last time grading felt like a mistake — what happened?
+5. What tools do you use before submit? eBay, spreadsheet, app?
+6. Would you use a 10-second grade-or-skip check every time?
 
-## Capture Per Call
+## Capture Per Conversation
 
-- Exact owner quote (verbatim).
-- Stated $ per missed lead.
-- Stated $ per month.
-- Tool stack (FSM, phone, lead sources).
-- Willingness signal: 0 / 1 / 2 / 3.
-- Next action + date.
+- Exact quote (verbatim).
+- Sport/card if mentioned.
+- Tool stack (eBay, CollX, spreadsheet).
+- Pain theme (PSA 9, fee regret, comp hunting).
+- Willingness: 0 / 1 / 2 / 3.
+- Used free scan? Y/N. Pro? Y/N.
 
 ## Willingness Signals
 
 | Signal | Action |
 |---|---|
-| "Yeah I'd pay for that." | Send pricing same day. |
-| "Send me your stuff." | Send 1-page report + pricing in same email. |
-| "How much?" | Quote Starter ($497 + $199/mo) verbally. Email follow-up. |
-| "I tried GHL / Podium / NeverMissLead." | Ask why they stopped. Gold. |
-| Vents for 5+ min | Real pain. Pilot candidate. |
+| "I'd pay for unlimited." | Note for pricing; send Pro if they ask. |
+| "Saved me from grading." | Ask for anonymized screenshot for UGC. |
+| Vents 5+ min about PSA 9 | Real pain. Priority follow-up. |
 
 ## Disqualifiers (drop)
 
-- 1–2 employees, < $200K/yr.
-- "All referrals, no online."
-- Multi-location / franchise.
-- "Send me an email" with no engagement after touch 3.
+- Never grades, only buys slabs.
+- Bulk grading business (Phase 3+ ICP).
+- Hostile to tools → stay helpful, no DM.
+
+## Reddit Rules
+
+- No getcardsnap.com link unless they ask.
+- No same link twice in r/sportscards within 7 days.
+- Help first. Always.

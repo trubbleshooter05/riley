@@ -1,106 +1,88 @@
-# 10 Service → SaaS Transition
+# 10 Scale What Works
 
-The transition only starts after Phase 2 is real. If you are reading this
-during Week 1, you are too early — go back to
-[00 First 7 Days](/okr/00-first-7-days).
+CardSnap is **already SaaS**. This page is for Phase 2+ when free scans and
+Pro signups are flowing and you need to **scale what converts**, not build
+from zero.
 
-## Prerequisites Before Touching SaaS
+If you are in Week 1, go back to [00 First 7 Days](/okr/00-first-7-days).
+
+## Prerequisites Before Scaling Spend
 
 All four must be true:
 
-1. ≥ 3 paying shops on the same 5 workflows.
-2. ≥ 3 saved-revenue stories with dollar numbers.
-3. Written SOPs for every onboarding step (one doc per workflow).
-4. Average onboarding ≤ 5 days, **without** you re-explaining the same
-   thing twice.
+1. ≥ 5 Pro signups from organic/community (not friends).
+2. ≥ 3 collector quotes you can reuse in content verbatim.
+3. You can name the **top 3 Reddit reply templates** that earn DMs.
+4. You can name the **top 3 SEO pages** driving signups in GSC/GA4.
 
-If any of these is false, stay in Phase 2. Going to SaaS too early kills
-the business — you ship a half-product with no proof and pilots churn.
+If any is false, stay in Phase 1 validation. Scaling noise kills conversion.
 
-## The 5 Workflows (the future product surface)
+## The Growth Surface (what to scale)
 
-These are the things you currently do by hand. SaaS = each becomes
-self-serve.
-
-| # | Workflow | Manual Today | Self-Serve Goal |
+| # | Surface | Scale Lever | Tool |
 |---|---|---|---|
-| 1 | Missed-call SMS template + rules | You edit Twilio / GHL configs | Owner edits in a 1-page UI |
-| 2 | Web/LSA/Yelp speed-to-lead | You wire Zapier per shop | Owner connects sources via OAuth |
-| 3 | Estimate follow-up sequence (Day 1/3/5/10) | You pull from Jobber/HCP, build per shop | Native Jobber/HCP integration runs it |
-| 4 | Weekly leak report | You write 5 lines per shop on Friday | Auto-generated dashboard email |
-| 5 | Compliance (10DLC, opt-in, opt-out) | You set up per shop | Built-in flow during signup |
+| 1 | SEO grade-or-skip pages | Ship more high-intent URLs | `growth:intel`, SEO batch |
+| 2 | r/sportscards replies | More helpful comments → DMs | Manual + grader scripts |
+| 3 | UGC Shorts | More hooks → site visits | `ugc:daily`, Remotion |
+| 4 | Pro conversion | Paywall copy, annual vs monthly | getcardsnap.com/pricing |
+| 5 | Retention | Watchlist, re-scan nudges | Product + email |
 
-## Mapping: Manual Step → SaaS Step
+## Activation Funnel (optimize in order)
 
-For each workflow, write a one-line "manual → self-serve" plan. Example:
+```
+SEO / Reddit / UGC
+        |
+        v
+Land on getcardsnap.com
+        |
+        v
+Run free scan (5 analyses)
+        |
+        v
+Hit paywall on scan 6 OR power user in week 1
+        |
+        v
+Pro $9.99/mo or $99/yr OR scan pack
+```
 
-> **Missed-call SMS template + rules**
-> Manual: I edit each shop's GHL workflow + 4 templates by hand.
-> Self-serve: Owner picks from 6 prewritten template families + sets
-> business hours in a 1-page UI. Defaults work for 80% of shops.
+Pick **one** leak per week. Do not redesign the whole funnel at once.
 
-Repeat for all 5. Ship the **two slowest** first.
+## Segment Expansion (Phase 3)
 
-## Onboarding Compression Targets
+Expand only after core sports card motion is green:
 
-| Phase | Manual Hours Per Shop | Calendar Days |
+| Segment | When | Motion |
 |---|---|---|
-| Phase 2 baseline | 6–10 hours | 3–5 days |
-| Phase 3 mid | 3–5 hours | 1–2 days |
-| SaaS ready | < 1 hour | Same day |
+| Pokémon | Phase 3 | SEO pages + r/PokeInvesting replies |
+| Yu-Gi-Oh / MTG | Phase 3+ | Programmatic grade-or-skip URLs |
+| Breakers / LCS | Phase 3+ | Different pitch; higher volume |
 
-Time the next 3 onboardings to the minute. Cut the slowest step every
-onboarding.
+Do not open two segments in the same week.
 
-## Pricing Evolution
+## Pricing Tests (one at a time)
 
-| Stage | Setup | Monthly | Touch Level |
-|---|---|---|---|
-| Phase 2 done-for-you | $497–$997 | $199–$499 | High touch |
-| Phase 3 hybrid | $297 | $149–$349 | Self-serve config + 1 onboarding call |
-| SaaS-only | $0 | $99–$249 | Self-serve via Loom + intercom |
+| Test | Hypothesis |
+|---|---|
+| Annual default vs monthly | Higher LTV, lower churn |
+| Scan pack upsell at scan 4 | Converts occasional users |
+| "Saved from grading" email | Reduces Pro churn |
 
-Keep a high-touch tier alive even in SaaS — it funds the next 10x.
+Log results on the scorecard for 2 weeks before next test.
 
-## What Stays A Service (never SaaS)
+## What NOT To Scale Yet
 
-- The first 14-day "saved revenue" story per shop.
-- Custom integrations beyond Jobber / HCP / GHL.
-- Multi-location enterprise installs.
-- Carrier-specific 10DLC rep registration if it gets messy.
+- Paid Meta/Google ads (until organic Pro conversion ≥ 3%).
+- Photo AI grading (unless scoped and shipped).
+- Marketplace features.
+- Apps outside card grading ROI.
 
-Trying to self-serve any of these wastes 6 months for < 10% of revenue.
+## Kill Rule Reminder
 
-## Transition Decision Tree (end of Day 90)
-
-```
-Onboarding < 1 day AND pilots activating without you?
-    -> Start SaaS-first cutover.
-       Self-serve signup in 30 days. Keep high-touch tier.
-
-Onboarding still 3+ days OR pilots need handholding?
-    -> Stay service-first.
-       Hire part-time ops. Ship 1 self-serve workflow per month.
-
-MRR < $2,000 by Day 90?
-    -> Re-read 07 Focus Filter.
-       Likely fix: tighter ICP or different trade. Not "go SaaS faster."
-```
-
-## What Not To Do Mid-Transition
-
-- Do not raise money before MRR > $5,000.
-- Do not redesign the product weekly.
-- Do not promise enterprise customers a roadmap.
-- Do not switch off the done-for-you tier until SaaS-only revenue covers
-  fixed costs.
+MRR < $200 by Day 60 → stop scaling, fix positioning/pricing first.
 
 ## Single Question To Ask Every Week
 
-> "Is the slowest part of onboarding still the same thing this week as
-> last week?"
+> "What is the slowest step in free → Pro this week, and did we ship one
+> fix for it?"
 
-If yes → that is the next thing to ship.
-
-If no → you are progressing. Update the
-[Dashboard](/okr/11-execution-dashboard).
+If the answer is no, next week is product/conversion work, not more SEO volume.

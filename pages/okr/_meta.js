@@ -10,7 +10,7 @@ export default {
   "07-focus-filter": "07 Focus Filter",
   "08-sales-customer-interview-playbook": "08 Sales + Interviews",
   "09-content-traction-system": "09 Content + Traction",
-  "10-service-to-saas-transition": "10 Service -> SaaS",
+  "10-service-to-saas-transition": "10 Scale What Works",
   "11-execution-dashboard": "11 Execution Dashboard",
   "12-source-insights-from-riley-sessions": "12 Source Insights"
 };

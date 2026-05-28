@@ -1,153 +1,145 @@
 # 08 Sales + Customer Interview Playbook
 
-Outreach scripts, audit-call structure, what to ask, what to capture.
+Reddit reply templates, DM structure, what to ask, what to capture.
 
 ## The Frame
 
-You are **not** selling software. You are doing a **free 15-minute leak
-audit** for a contractor shop owner. That is the wedge that gets you
-booked. The pitch happens **after** they describe the leak in their
-own words.
+You are **not** spamming getcardsnap.com on r/sportscards. You are being
+the most helpful person in the thread about **grading ROI**. CardSnap is
+the tool you mention **only when they ask** how to check the math.
 
-## Targeting (who to message)
+## Targeting (who to reply to)
 
-ICP filter — only message shops where you can verify ≥3 of:
+ICP filter — only engage posts where you can verify ≥3 of:
 
-- HVAC, plumbing, or electrical
-- 3–15 employees (LinkedIn / "About Us" / Yelp staff count)
-- Already advertising (Google LSA, Yelp ads, Facebook ads, paid site)
-- Has a booking page or "Request Service" web form
-- Owner-led (you can find the owner's name)
+- Grading intent ("should I grade," PSA submit, centering worry, PSA 9 vs 10)
+- Hobby collector (not LCS bulk submission ad)
+- Mentions eBay comps, raw value, or PSA fees
+- Posted in last 72 hours (< 30 replies = easier to be seen)
+- You can add genuine value without inventing card specifics
 
-## Cold Outreach Scripts
+Skip: slab porn, break spam, WTS/WTT only, vendor ads.
 
-### Phone (best channel)
+## Reddit Reply Templates (helpful first, no link)
 
-> "Hey, is this [Owner First Name]? Greg here — quick non-sales question,
-> 60 seconds. I help shops like yours plug missed-call and follow-up
-> leaks. Can I do a free 15-min audit of your phone + web lead flow this
-> week? Worst case you get a one-page report. Yes or no, I'll respect
-> your time either way."
+### "Should I grade this card?"
 
-### SMS (after a missed call from your number, with consent)
-
-> "[First Name], Greg here. I help 3–15 person [HVAC] shops plug
-> missed-call + estimate follow-up leaks. Free 15-min audit this week —
-> you'll get a 1-page report either way. Want me to send a calendar
-> link?"
-
-### IG / FB DM (worst channel but still works)
-
-Personalize line 1 only.
-
-> "Saw the [recent Yelp / IG / website detail]. I help shops like yours
-> stop losing jobs to missed calls + slow follow-up. Free 15-min audit
-> this week, you get a 1-page report. Worth a look?"
-
-### Email (cold, owner-direct)
-
-Subject: _Quick leak-audit for [Shop Name]?_
-
-Body:
-
-> Hi [First Name],
+> PSA 10 comps can lie. Run the PSA 9 scenario before you mail it in.
 >
-> I help 3–15 person HVAC shops plug 3 leaks: missed calls, slow web/LSA
-> replies, unsold estimates.
+> Quick check:
+> 1. What's raw selling for today (recent sold, not listed)?
+> 2. What's PSA 9 actually sell for on this card (not PSA 10)?
+> 3. Subtract PSA fee + shipping (~$50 all-in on one card).
 >
-> Free 15-minute audit this week. You'll get a 1-page report either way —
-> what you're missing and roughly what it's costing.
->
-> Worth a quick call? [calendar link]
->
-> — Greg
+> If PSA 10 upside after fees is under ~$25 vs selling raw, I'd sell raw or
+> wait. Centering looks like the swing factor on your photos.
 
-## Follow-Up Cadence
+### "PSA 9 destroyed my upside"
+
+> This is the most common grading regret. People price off PSA 10 and forget
+> PSA 9 is the more likely outcome.
+>
+> Before the next submit, model three numbers: raw, PSA 9, PSA 10. If PSA 9
+> is a loss after fees, it's a skip unless you're grading for PC only.
+
+### "Is grading worth it on [player/card]?"
+
+> Depends on spread, not hype. If raw is $40 and PSA 10 is $120 but PSA 9 is
+> $55, you're paying ~$50 in fees to maybe gain $15 or lose on a 9.
+>
+> What's the card and rough condition? Happy to sanity-check the math.
+
+### When they ask "how do you calculate that?"
+
+> I use CardSnap for the raw vs 9 vs 10 math before I submit. Text input, pulls
+> comps, shows grade or skip. Free tier at getcardsnap.com if you want to run
+> your card. No affiliation, just saves me spreadsheet time.
+
+## DM Follow-Up (after they engage on your comment)
+
+> Hey — saw your reply on the [card] thread. Did you end up grading or selling
+> raw? Curious if the PSA 9 scenario matched what happened.
+
+If they vent about grading regret → capture quote → optional free scan offer:
+
+> Want me to run it through CardSnap and send you the breakdown? Takes 30 sec.
+
+## Follow-Up Cadence (DM only, not public spam)
 
 | Touch | Day | Channel | Message |
 |---|---|---|---|
-| 1 | 0 | Initial channel | Above |
-| 2 | +3 | Same channel | "Bump in case you missed — still down to a quick 15-min audit?" |
-| 3 | +7 | Different channel (e.g. email → SMS) | "Last try — happy to send the 1-page checklist for free if you'd rather DIY." |
-| 4 | +21 | Same as touch 1 | "Quarterly check — anything changed on phone / lead follow-up?" |
+| 1 | 0 | Reddit comment | Helpful reply (no link) |
+| 2 | +1 | DM (if they replied) | Short follow-up question |
+| 3 | +4 | DM | Offer free scan walkthrough |
+| 4 | +14 | DM | "Still grading this year? What changed?" |
 
-After touch 4 with no reply → mark dead and stop.
+After touch 4 with no reply → mark dead.
 
-## Audit Call Structure (15–20 min)
+## Collector Conversation Structure (10–15 min async OK)
 
-### 1. Frame (1 min)
+### 1. Frame
 
-> "I'll spend 15 minutes asking how leads + calls flow through your shop,
-> then send you a 1-page report. No pitch unless you ask for one."
+> Not selling anything. Researching how collectors decide grade vs raw before
+> PSA fees. Mind if I ask 4 quick questions?
 
-### 2. The Leak Questions (10 min — use exact wording)
+### 2. The Grading Questions
 
-- "Walk me through what happens when a call comes in at 7 PM on a
-  Tuesday."
-- "Roughly what % of inbound calls do you think your team actually
-  picks up?"
-- "When a Yelp / Google / Facebook lead form fills out, how long until
-  someone replies?"
-- "After you give an estimate, who follows up if the customer doesn't
-  book? When?"
-- "Last time you lost a job you should have won — what happened?"
-- "Roughly what's an average ticket on a [service call / install]?"
-- "If you closed one more of those a month, what would that be worth?"
+- "Walk me through the last card you sent to PSA. What did you expect vs get back?"
+- "Do you check PSA 9 comps or mostly PSA 10?"
+- "Roughly how much did fees + shipping run?"
+- "Last time grading felt like a mistake — what happened?"
+- "Before you submit, what tools do you use? eBay sold, spreadsheet, app?"
+- "If you had a 10-second grade-or-skip check, would you use it every time?"
 
-### 3. Mirror Back (2 min)
+### 3. Mirror Back
 
-> "Sounds like the biggest leak is [the one they emphasized] — costing
-> roughly [their $] a month. Did I hear that right?"
+> "Sounds like the biggest pain is [PSA 9 surprise / fee regret / comp hunting].
+> Did I hear that right?"
 
-Wait. Let them correct or confirm. **Capture the exact phrasing.**
+Wait. Capture exact phrasing.
 
-### 4. The Soft Pitch (2 min, only if they confirm a leak)
+### 4. Soft Offer (only if they confirm pain)
 
-> "There's a setup I run for shops your size that plugs that leak in
-> about 5 days on top of your Jobber. Want me to walk you through what
-> it does and what it costs, or do you just want the report?"
+> "I built CardSnap for exactly that — raw vs 9 vs 10 before fees. Free tier
+> if you want to run your next borderline card. No call needed."
 
-If "walk me through" → quick Phase 2 pitch.
-If "just the report" → send it, drop into the 21-day follow-up.
+### 5. Wrap
 
-### 5. Wrap (1 min)
+> "Mind if I quote you anonymously for a post? And anyone else you know who
+> submits blind?"
 
-> "Two quick asks: (1) any other shop owner you trust who'd benefit from
-> the audit? (2) cool if I send the report by end of day tomorrow?"
-
-## What To Capture (every call)
+## What To Capture (every conversation)
 
 In the Rosetta tracker:
 
-- Exact owner quote about the leak (verbatim, not paraphrased).
-- Stated $ impact per missed lead.
-- Stated $ impact per month.
-- Tool stack (FSM, phone, lead sources).
-- Willingness signal: 0 / 1 / 2 / 3.
-- Next action + date.
+- Exact quote (verbatim).
+- Card/sport if mentioned.
+- Tool stack (eBay, CollX, spreadsheet).
+- Pain theme (PSA 9, fee regret, comp hunting).
+- Willingness: 0 / 1 / 2 / 3.
+- Used free scan? Y/N.
+- Upgraded to Pro? Y/N.
 
-## Buying Signals (mark these immediately)
+## Willingness Signals
 
 | Signal | Action |
 |---|---|
-| "Yeah, I'd pay for that." | Send pricing same day. |
-| "Send me your stuff." | Send 1-page report + pricing in same email. |
-| "How much is it?" | Quote Starter tier verbally. Send written follow-up. |
-| "I tried [GHL / Podium / NeverMissLead]." | Ask why they stopped. This is gold. |
-| Talked over you to vent for 5+ min | Real pain. Pilot candidate. |
+| "I'd pay for unlimited scans." | Note for pricing tests. Send Pro link if they ask. |
+| "This saved me from grading." | Ask to screenshot (anonymized) for UGC. |
+| "I use CollX for everything." | Ask what CollX doesn't do for grade decisions. |
+| Vents 5+ min about PSA 9 | Real pain. Priority follow-up. |
 
-## Disqualifiers (drop and move on)
+## Disqualifiers (drop)
 
-- 1–2 employees, < $200K/yr.
-- "We don't really do online — all referrals."
-- Multi-location / franchise (different sales cycle).
-- "Send me an email" with no engagement after touch 3.
+- Never grades, only buys slabs.
+- Bulk submission business (different ICP for Phase 3+).
+- Wants photo AI only, rejects text ROI.
+- Hostile to any tool mention → stay helpful, no DM.
 
-## Daily Sales Output
+## Objections
 
-| Metric | Daily Floor |
+| Objection | Response |
 |---|---|
-| Outreach messages | 10 |
-| Follow-ups inside cadence | 3 |
-| Conversations (call or audit) | 1 |
-| Rosetta quotes captured | 1 |
+| "Comps are wrong." | "Agreed they're noisy. CardSnap uses conservative sold data; treat verdict as one input." |
+| "I only grade PC." | "Then ROI is optional. Most people still hate fee regret on PC submits." |
+| "CollX already does this." | "CollX tracks collection. Do they show PSA 9 downside before you submit?" |

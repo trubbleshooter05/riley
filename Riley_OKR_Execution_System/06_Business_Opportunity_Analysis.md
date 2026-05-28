@@ -6,24 +6,24 @@ Why this niche, this wedge, this ICP. Re-read when tempted to switch.
 
 | Segment | Estimated US Count | Why It Matters |
 |---|---|---|
-| HVAC contractors | ~120,000 shops | Largest trade segment; high job ticket ($300–$15K) |
-| Plumbing contractors | ~130,000 shops | High emergency / after-hours call share |
-| Electrical contractors | ~80,000 shops | LSA-heavy; phone-driven |
-| Combined "3–15 employee" SMB sweet spot | ~150,000 shops | Already paying for FSM software |
+| Hobby sports card collectors | ~4M active | PSA submissions growing; grading is mainstream again |
+| Pokémon / TCG collectors | ~2M+ | Same PSA math, high social volume |
+| "Grades 5–50 cards/year" sweet spot | ~500K | Enough pain to pay $10/mo; not enterprise bulk |
+| Breakers / small LCS (Phase 3+) | ~50K | Higher volume, different sales motion |
 
-Even at 0.1% capture, that is **150 paying shops** — comfortably past the
-12-month North Star.
+Even at 0.2% Pro capture of the sweet spot, that is **1,000 paying users**
+— past the 12-month North Star.
 
 ## ICP (be ruthless about this)
 
 | Attribute | Yes | No |
 |---|---|---|
-| Trade | HVAC, plumbing, electrical | Construction, landscaping, real estate (later) |
-| Employees | 3–15 | 1–2 (no budget) or 50+ (enterprise sales cycle) |
-| Annual revenue | $300K–$3M | < $200K or > $5M |
-| Tool stack | Jobber, Housecall Pro, GHL, "nothing" | ServiceTitan, BuilderTrend (enterprise) |
-| Decision maker | Owner or office manager | Field tech, franchisee, multi-location ops |
-| Lead sources | LSA, Google Ads, Yelp, BBB | Pure referral / repeat (no acquisition pain) |
+| Segment | Hobby collector, submits to PSA sometimes | Bulk grading business, PSA employee |
+| Behavior | Hunts eBay sold comps before submit | Never grades, only buys slabs |
+| Volume | 5–50 submissions/year | 500+/year (different product needs) |
+| Tool stack | eBay, 130point, maybe CollX/spreadsheet | Full LCS inventory system only |
+| Decision maker | Self | Shop manager buying for 10 employees |
+| Pain moment | Before mail-in or show purchase | After slab is back (too late) |
 
 Only ICP fits get worked. Everyone else goes in a "later" pile, not the
 active pipeline.
@@ -32,67 +32,62 @@ active pipeline.
 
 | Leak | Why It Exists | Direct $ Impact |
 |---|---|---|
-| Missed inbound call | Owner on job / lunch / sleeping; 85% of voicemail callers never call back | $300–$1,500 per call |
-| Slow web / LSA / Yelp reply | Lead form sits 2–6 hours; 78% of callers move on in 60 seconds | $300–$1,500 per lead |
-| Unsold estimate | No follow-up after Day 0; estimates rot quietly | $1,000–$8,000 per cold estimate |
+| Grading on PSA 10 hype | One comp looks great; PSA 9 math kills upside | $25–$100+ lost per bad submit |
+| Submitting blind | No raw vs graded spread math before fees | $50+ fees on cards that should stay raw |
+| Borderline cards forgotten | Meant to re-check before show/submit batch | Opportunity cost + bad batch submissions |
 
-The wedge is fixing **all three** in one install on top of their existing
-FSM software.
+The wedge is answering **should I grade this card?** in seconds, not
+building another marketplace or inventory app.
 
 ## Competition Map
 
-| Category | Examples | Why We Beat Them On The Wedge |
+| Category | Examples | Why CardSnap Wins On The Wedge |
 |---|---|---|
-| FSM giants | Jobber, Housecall Pro, ServiceTitan | They own scheduling, not the phone leak |
-| All-in-one agency stacks | GoHighLevel resellers | Real cost $400–$1,700/mo; bloat; owner doesn't want a CRM |
-| Missed-call-only tools | NeverMissLead, LeadTruffle, RecoverFlow | Single-feature; we bundle the 3 leaks + Jobber/HCP integration |
-| AI receptionists | AgentZap, AINORA, ClaireAI | Voice-AI sales cycle; we sell a 24h install, not "let AI talk" |
-| DIY (Twilio + Zapier) | nothing | Owners won't build it; we ship it preconfigured |
+| Marketplaces / inventory | CollX, Ludex, Market Movers | They track collection; CardSnap decides grade vs raw |
+| Comp tools | eBay sold, 130point, Card Ladder | Point solutions; CardSnap bundles ROI verdict |
+| Spreadsheet DIY | Personal Excel | Collectors won't maintain it; CardSnap is instant |
+| PSA / grading companies | PSA, BGS, SGC | They grade; CardSnap sits **before** fees |
+| Generic "AI card scan" apps | Various | CardSnap owns **grading ROI intent**, not identification alone |
 
-Our edge is **focus + integration + speed-to-result**, not a new feature
-nobody has.
+Our edge is **PSA 9 downside + grade-or-skip verdict**, not PSA 10 hype alone.
 
-## Pricing Hypothesis (kill or confirm in Phase 2)
+## Pricing (live on getcardsnap.com)
 
-| Tier | Setup | Monthly | What's Included |
-|---|---|---|---|
-| Starter | $497 | $199 | Missed-call text-back + estimate follow-up |
-| Pro | $797 | $349 | + Web/LSA/Yelp speed-to-lead, weekly leak report |
-| Pro+ | $997 | $499 | + AI receptionist add-on, dedicated number, monthly review call |
+| Tier | Price | What's Included |
+|---|---|---|
+| Free | $0 | 5 analyses |
+| Pro monthly | $9.99/mo | Unlimited analyses |
+| Pro annual | $99/yr | Unlimited analyses |
+| Scan packs | $9.99–$79 | 10 / 50 / 200 scans |
 
-Anchor: "If we don't recover one job in 30 days, you get a full refund."
+Anchor: *"Know if your card is worth grading before you pay PSA fees."*
 
 ## Distribution Channels (ranked)
 
 | Rank | Channel | Why |
 |---|---|---|
-| 1 | Cold outreach (DM + phone) to ICP shops | Fastest path to first 5 pilots |
-| 2 | "Alternative to Jobber / Podium / GoHighLevel" SEO content | Buyer intent, compounds |
-| 3 | Reddit / FB blue-collar group help (no pitching) | Earn the right to be in DMs |
-| 4 | Integration partnerships (Jobber Apps, HCP marketplace) | Activates after 10+ shops |
-| 5 | Referrals from current pilots | Highest conversion once live |
-| 6 | Trade association sponsorships / podcasts | Quarter 2+ |
-| 7 | Paid ads | After 10+ paying shops |
+| 1 | SEO ("should I grade," grade-or-skip pages) | High intent, compounds |
+| 2 | r/sportscards helpful replies → DMs | Earned trust, fast feedback |
+| 3 | UGC Shorts / TikTok / Reels | Hook: "I almost paid $50 to learn PSA 9 exists" |
+| 4 | LinkedIn (collector + investor crossover) | 2 posts/week |
+| 5 | YouTube grading ROI content | Weekly script from UGC pack |
+| 6 | Discord / show floor (Phase 3+) | After organic proof |
+| 7 | Paid ads | After Pro conversion proven organic |
 
 ## Risks And Counter-Plays
 
 | Risk | Counter |
 |---|---|
-| Red ocean (every GHL agency does this) | Niche tightly: one trade, one tool, one promise |
-| Jobber/HCP build it natively | Be the integration / overlay, not the replacement |
-| Owner can't get to inbox to approve | Phone + SMS-first onboarding |
-| Twilio / SMS compliance (10DLC) | Bake compliance into onboarding; pass through cost |
-| Pilot churn after 90 days | Weekly leak report = visible saved revenue = retention |
+| "I just use eBay sold" | Show PSA 9 scenario + fees in one view |
+| Comp data wrong / stale | Methodology page + conservative defaults |
+| Reddit bans self-promotion | Help first; link only when asked |
+| CollX adds grading ROI | Move faster on SEO + community moat |
+| MRR < $200 by Day 60 | Kill rule: rethink pricing/positioning |
 
-## Adjacent Niches (parked, not chased)
+## When To Re-read This Page
 
-Only allowed in Quarter 2+:
+- You want to pivot to NFTs, fantasy sports, or non-card categories.
+- You want to build photo AI before text ROI is validated.
+- You forgot why CardSnap is not CollX.
 
-- Roofing / storm restoration (AccuLynx fatigue, high ticket).
-- Garage door / pest control / water damage (same wedge, smaller TAM).
-- Med spas (high spend but heavier integration).
-- Solo PI / family law firms (highest $/missed call but bar-regulated).
-
-Put any of these in the parking lot via
-[07 Focus Filter](/okr/07-focus-filter) — do **not** add to active
-pipeline before Day 90.
+Then close this tab and open [04 Daily Action System](/okr/04-daily-action-system).

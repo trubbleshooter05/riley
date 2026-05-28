@@ -8,8 +8,8 @@ get to bypass the system. Run it through here first.
 For any new idea, write down a yes/no answer. If you cannot answer in 60
 seconds, the answer is **no**.
 
-1. **Does it move one of the three anchor numbers** (audit calls, paying
-   pilots, saved-revenue stories) **this week**?
+1. **Does it move one of the three anchor numbers** (paid signups, free scans,
+   collector pain quotes) **this week**?
 2. **Does it fit inside the current phase** in
    [05 Phase-By-Phase Playbook](/okr/05-phase-by-phase-playbook)?
 3. **Is it the simplest version of itself**, or am I scope-creeping?
@@ -30,40 +30,40 @@ seconds, the answer is **no**.
 
 | Temptation | What's Really Happening | Override |
 |---|---|---|
-| "Let me add a second trade this week." | You are avoiding outreach pain. | Stay on one trade until Phase 2. |
-| "Maybe med spas / lawyers / dentists." | You are running from a hard week, not chasing a better niche. | Park. Return after 10 audit calls. |
-| "Let me redesign the landing page." | You have 0 paying shops. | Send 10 messages instead. |
-| "Let me build my own SaaS UI now." | Phase 2 hasn't started. | Run the fix manually first. |
-| "Let me try a new outreach channel." | The current channel hasn't been worked for 100 messages. | Hit 100 first. |
+| "Let me add Pokémon and football and TCG this week." | You are avoiding Reddit reply grind. | Stay on one segment until Phase 2. |
+| "Maybe I should build for breakers / LCS / slab flippers." | You are running from a slow week, not chasing a better ICP. | Park. Return after 10 collector conversations. |
+| "Let me redesign the landing page." | You have weak Pro conversion from weak traffic. | Post 10 replies instead. |
+| "Let me add photo scanning now." | Phase 1 hasn't confirmed text ROI is enough. | Ship SEO pages instead. |
+| "Let me try TikTok before Reddit works." | Reddit hasn't been worked for 100 replies. | Hit 100 first. |
 
 ## Niche-Switch Override (read this carefully)
 
-You are **not** allowed to switch out of home services until:
+You are **not** allowed to switch out of **card grading ROI** until:
 
-- 30+ audit calls completed across at least 2 trades (e.g. HVAC + plumbing).
-- 0 trades produced any "yeah I'd pay" signal.
-- The Rosetta tracker shows ≤ 1 repeated leak phrase across all 30 calls.
+- 30+ collector conversations across at least 2 segments (e.g. sports + Pokémon).
+- 0 segments produced any "grading regret" signal.
+- The Rosetta tracker shows ≤ 1 repeated pain phrase across all 30 conversations.
 
 Anything less and the switch is panic, not data.
 
-## Trade-Switch Allowed (this is fine)
+## Segment-Switch Allowed (this is fine)
 
-Switching **trade within home services** is allowed mid-Phase 1:
+Switching **segment within card grading** is allowed mid-Phase 1:
 
-- HVAC → plumbing → electrical → roofing.
-- Same wedge, same offer, just different lead list and a new vocabulary.
-- Do not switch trade more than once per week.
+- Baseball/basketball → Pokémon → Yu-Gi-Oh → football.
+- Same wedge, same product, just different subreddit and vocabulary.
+- Do not switch segment more than once per week.
 
 ## When To Use This Page
 
 | Trigger | Use Filter? |
 |---|---|
 | New idea while eating | Yes |
-| New idea after a rough call | Yes (also: take a walk) |
+| New idea after a rough thread | Yes (also: take a walk) |
 | New idea after reading a thread | Yes |
 | New idea from another founder | Yes |
-| Pivot to "real estate agents / med spas / lawyers" | Yes — always |
-| Naming the company | No, that is fine, just do not redo it |
+| Pivot to "NFT cards / crypto / fantasy sports" | Yes — always |
+| Tweaking CardSnap pricing | No, that is fine, just test one change at a time |
 
 ## The One Sentence
 

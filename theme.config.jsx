@@ -1,11 +1,11 @@
 export default {
-  logo: <span>Riley OKR — Home Services SaaS</span>,
+  logo: <span>Riley OKR — CardSnap</span>,
   footer: {
-    text: "Daily execution OS for the missed-call / speed-to-lead / estimate follow-up wedge"
+    text: "Daily execution OS for CardSnap — grading ROI before you pay PSA fees"
   },
   useNextSeoProps() {
     return {
-      titleTemplate: "%s | Riley OKR — Home Services SaaS"
+      titleTemplate: "%s | Riley OKR — CardSnap"
     };
   }
 };

@@ -1,21 +1,19 @@
-# Riley OKR — Home Services Missed-Call SaaS
+# Riley OKR — CardSnap
 
-A Next.js + Nextra docs site that turns the new SaaS direction into a daily
-operating system: a homepage that tells you what to do today, a `/okr` command
-center, and one page per phase of the 90-day plan.
+A Next.js + Nextra docs site that turns the CardSnap growth direction into a
+daily operating system: a homepage that tells you what to do today, a `/okr`
+command center, and one page per phase of the 90-day plan.
 
 ## The Idea (one paragraph)
 
-A productized fix for the three places HVAC, plumbing, and electrical shops
-already on Jobber or Housecall Pro leak revenue:
+**CardSnap** ([getcardsnap.com](https://getcardsnap.com)) helps collectors
+answer *should I grade this card?* before paying PSA fees. Text-based analysis
+shows raw vs PSA 9 vs PSA 10 economics, fees, and a grade-or-skip verdict.
 
-1. **Missed inbound calls** (after-hours, on-job, lunch hours) →
-   instant SMS text-back within 60 seconds.
-2. **Web form / LSA / Yelp leads** → speed-to-lead reply in under 2 minutes.
-3. **Unsold estimates** → automated Day 1 / 3 / 5 / 10 follow-up sequence.
+Free tier: 5 analyses. Pro: $9.99/mo or $99/yr. Scan packs for occasional users.
 
-Start as a done-for-you service for 3–15 employee shops. Productize as the same
-five workflows ship 20+ times. Flip to SaaS once activation is repeatable.
+Growth motion: SEO (grading ROI intent) + r/sportscards community replies +
+daily UGC shorts + LinkedIn. North star: paid signups and MRR.
 
 ## Structure
 
