@@ -17,7 +17,7 @@ The one sentence everything ladders up to.
 | Paying Pro users | 800–1,000 (mix of $9.99/mo and $99/yr) |
 | Monthly analyses run | 50,000+ |
 | Organic search clicks (GSC) | 20,000+/mo |
-| Logo churn (monthly) | < 8% |
+| Logo churn (monthly) | < 8% (stretch; expect 15–25% on subscription if usage is batch-only) |
 | Collector referral rate | ≥ 20% of new Pro signups |
 
 ## Kill Rule (from portfolio scoreboard)

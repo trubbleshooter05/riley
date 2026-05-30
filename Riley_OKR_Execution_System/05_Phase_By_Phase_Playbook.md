@@ -33,13 +33,20 @@ Specific moves:
 Exit gate:
 
 - 10+ collector conversations done.
-- ≥30 free scans driven from community outreach.
-- ≥5 Pro signups OR ≥10 collectors said they'd pay for unlimited.
+- ≥30 free scans driven from community outreach (**real runs**; track
+  **completion rate**, not starts only).
+- ≥5 Pro signups OR ≥2 validated scan-pack intents OR ≥1 pack purchase.
+- **"Would pay" counts only if:** ≥3 free scans OR hit paywall OR
+  card-specific reason — not Reddit politeness.
+
+**Phase 1 channel rule:** Reddit DMs/conversations first. SEO and UGC are
+compounding (Phase 2), not validation signal in Weeks 1–3.
 
 If you miss the gate by end of Week 3:
 
-- 0 of 10 said grading regret cost them money → **wrong segment**. Switch
-  sport/TCG. Do **not** switch out of card grading.
+- 0 of 10 said grading regret cost them money → switch **segment once**.
+  Do **not** switch out of card grading. Do **not** hunt a third segment.
+- **Two segments, zero validated pay signal** → kill monetization thesis.
 - 3+ said the pain is real but **0 will use the tool** → narrow ICP (high-volume
   submitters, breakers) or fix onboarding (first scan experience).
 - New idea wants to take over your brain → open

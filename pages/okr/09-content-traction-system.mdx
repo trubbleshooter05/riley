@@ -13,6 +13,12 @@ Every piece of content must answer one of three things:
 
 No generic "5 mistakes collectors make." Only repeat what real collectors said.
 
+## Phase 1 Override (Weeks 1–3)
+
+**Do not render UGC or ship SEO volume until you have 5 verbatim collector
+quotes.** Reddit conversations are the only Phase 1 channel that produces
+validation signal. UGC and SEO are Phase 2 compounding.
+
 ## Content Pillars (CardSnap)
 
 | Pillar | Topic | Example |
@@ -25,9 +31,9 @@ No generic "5 mistakes collectors make." Only repeat what real collectors said.
 
 | Rank | Channel | Format | Cadence | Why |
 |---|---|---|---|---|
-| 1 | SEO (getcardsnap.com) | Grade-or-skip + "should I grade" pages | 3+/week (from growth intel) | Buyer intent, compounds |
-| 2 | r/sportscards | Helpful comment, link only when asked | Daily 5–10 replies | Earns DM credibility |
-| 3 | UGC Shorts / TikTok / Reels | 30–60 sec scan reveal | 3+/week (`ugc:daily`) | Hooks match search intent |
+| 1 | r/sportscards | Helpful comment → DM | Daily 5–10 replies | **Phase 1:** pain quotes |
+| 2 | SEO (getcardsnap.com) | Grade-or-skip pages | Phase 2 volume | Compounds, slow to validate |
+| 3 | UGC Shorts / TikTok / Reels | 30–60 sec scan reveal | Phase 2 (`ugc:daily`) | Output ≠ validation signal |
 | 4 | LinkedIn | Collector quote + ROI lesson | 2/week | Crossover audience |
 | 5 | YouTube | Weekly script from UGC pack | 1/week | Long-tail SEO support |
 | 6 | Reddit post (discussion) | "PSA 9 killed my upside" story | 1/month max | Inbound only if genuine |

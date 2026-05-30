@@ -29,6 +29,7 @@ shorts + LinkedIn. North star: paid signups and MRR.
 | `10_Service_To_SaaS_Transition.md` | Scale what works (CardSnap is already SaaS) |
 | `11_Execution_Dashboard.md` | Weekly scorecard + anchor metrics |
 | `12_Source_Insights_From_Riley_Sessions.md` | Why CardSnap, why this wedge |
+| `13_Opus_Validation_Amendments.md` | Opus stress-test changes (May 2026) |
 
 ## How This Relates To The Site
 

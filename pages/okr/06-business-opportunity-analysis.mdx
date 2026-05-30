@@ -62,13 +62,24 @@ Our edge is **PSA 9 downside + grade-or-skip verdict**, not PSA 10 hype alone.
 
 Anchor: *"Know if your card is worth grading before you pay PSA fees."*
 
+### Phase 1 validation (measure both)
+
+| Model | Why test it |
+|---|---|
+| Scan packs ($9.99–$79) | Matches 5–50 submits/year; pay when batching |
+| Pro ($9.99/mo / $99/yr) | Power users; watch churn after submission windows |
+
+Free tier (5 scans) may cover a low-volume collector's annual need — track
+who hits paywall vs stops at 5. One **pack purchase** beats ten verbal
+"would pay" answers.
+
 ## Distribution Channels (ranked)
 
 | Rank | Channel | Why |
 |---|---|---|
-| 1 | SEO ("should I grade," grade-or-skip pages) | High intent, compounds |
-| 2 | r/sportscards helpful replies → DMs | Earned trust, fast feedback |
-| 3 | UGC Shorts / TikTok / Reels | Hook: "I almost paid $50 to learn PSA 9 exists" |
+| 1 | r/sportscards helpful replies → DMs | **Phase 1:** only channel that produces pain quotes fast |
+| 2 | SEO ("should I grade," grade-or-skip pages) | High intent, compounds — Phase 2 volume |
+| 3 | UGC Shorts / TikTok / Reels | Phase 2 compounding — not validation signal |
 | 4 | LinkedIn (collector + investor crossover) | 2 posts/week |
 | 5 | YouTube grading ROI content | Weekly script from UGC pack |
 | 6 | Discord / show floor (Phase 3+) | After organic proof |

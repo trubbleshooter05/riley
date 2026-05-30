@@ -54,11 +54,14 @@ After touch 4 with no reply → mark dead.
 ## Capture Per Conversation
 
 - Exact quote (verbatim).
+- **Type: seller (ROI) | display (grades regardless of math).**
 - Sport/card if mentioned.
 - Tool stack (eBay, CollX, spreadsheet).
 - Pain theme (PSA 9, fee regret, comp hunting).
 - Willingness: 0 / 1 / 2 / 3.
-- Used free scan? Y/N. Pro? Y/N.
+- Used free scan? Y/N. Pro or pack? Y/N.
+
+**"Would pay" only counts if:** ≥3 free scans OR hit paywall OR card-specific reason.
 
 ## Willingness Signals
 

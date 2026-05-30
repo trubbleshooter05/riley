@@ -19,13 +19,15 @@ Do:
 3. Send **10 helpful Reddit replies** (no CardSnap link unless they ask).
    See [08 Sales + Customer Interviews](/okr/08-sales-customer-interview-playbook).
 4. Run **5 CardSnap scans** on cards from those threads (practice the math
-   you will explain in replies).
+   you will explain in replies). **Real runs on getcardsnap.com only** — not
+   UGC video renders.
 
 Done means:
 
 - 30 collector leads listed.
 - 10 Reddit replies posted.
 - Dashboard updated.
+- If you counted UGC as scans, correct the sheet — scans = real CardSnap runs.
 
 ## Day 2: Follow Up And Add Leads
 
@@ -45,6 +47,8 @@ Done means:
 - 50 total leads.
 - 20 total replies posted.
 - At least 1 active DM thread.
+- At least 1 verbatim collector quote captured (tag seller vs display).
+- Real CardSnap scans only — do not count UGC renders as scans.
 
 ## Day 3: First Collector Conversations
 
@@ -61,7 +65,8 @@ Do:
 Done means:
 
 - 3+ active conversations, or 15 new replies.
-- 5 collector quotes captured.
+- **≥3 cumulative** collector quotes captured (Day 2 target was ≥1).
+- Top 3 pain themes drafted if quotes exist.
 
 ## Day 4: Tool Stack + CardSnap Usage Research
 
@@ -141,11 +146,16 @@ Done means:
 
 If after 10 real collector conversations:
 
-- **0–2** say grading regret / PSA 9 pain cost them real money → open
-  [07 Focus Filter](/okr/07-focus-filter) and switch **segment** (e.g.
-  Pokémon → basketball) **before** switching niches entirely.
-- **3+** say the pain is real but **none** would use a free grading ROI tool
+- **0–2** say grading regret / PSA 9 pain cost them real money → switch
+  **segment once** (e.g. sports → Pokémon). **Not a third segment.**
+- **Two segments, zero validated pay signal** (pack or Pro intent per
+  dashboard rules) → kill monetization thesis; do not switch product without
+  data.
+- **3+** say the pain is real but **none** will use a free grading ROI tool
   → kill or narrow ICP (e.g. high-volume submitters only).
 - **3+** say the pain is real **and** ≥3 used CardSnap free and said it helped
   → graduate to [05 Phase-By-Phase Playbook](/okr/05-phase-by-phase-playbook)
   Phase 2 (growth scale).
+
+**"Would pay" counts only if:** ≥3 free scans OR hit paywall OR card-specific
+reason — not verbal nice-ness on Reddit.

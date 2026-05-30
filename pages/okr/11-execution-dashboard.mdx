@@ -12,6 +12,19 @@ The only page you must open every day. Numbers, not feelings.
 
 Everything else is a leading indicator for these three.
 
+## Phase 1 Measurement Rules (Weeks 1–3)
+
+**Priority order:** conversations + quotes → real scans → replies/leads → UGC/SEO.
+
+| Counts | Does not count |
+|---|---|
+| Real CardSnap runs on a card (getcardsnap.com) | UGC video renders |
+| Two-way DM threads | One-way replies with no response |
+| Verbatim collector quotes (tag **seller** vs **display**) | Paraphrased summaries |
+| "Would pay" only if ≥3 free scans OR hit paywall OR card-specific reason | Reddit upvotes, verbal "yeah I'd pay" |
+
+**Validate scan packs and Pro equally** — ICP submits 5–50×/year; pay-per-use may fit better than subscription.
+
 ## Weekly Scorecard Template
 
 Copy this into your sheet every Sunday. Color green / yellow / red on
@@ -19,17 +32,20 @@ Friday.
 
 | Metric | Target | Actual | Color |
 |---|---|---|---|
-| New collector leads | 25 | | |
+| Two-way DM conversations | 5 | | |
+| Rosetta quotes captured (verbatim) | 5 | | |
+| Seller-type quotes (ROI-driven) | 3 | | |
+| Free CardSnap scans (real runs only) | 10 | | |
+| Free scan completion rate | 70%+ | | |
+| Scan pack purchase intent (validated) | 2 | | |
 | Helpful touches (replies/DMs) | 50 | | |
+| New collector leads | 25 | | |
 | Follow-ups inside cadence | 15 | | |
-| Conversations completed | 5 | | |
-| Free CardSnap scans (from outreach) | 10 | | |
-| Rosetta quotes captured | 5 | | |
+| Reddit replies that earned DMs | 3 | | |
 | Pro signups | 3 (Phase 2+) | | |
 | MRR | + $50 (Phase 2+) | | |
 | GSC clicks (week) | 200 (Phase 2+) | | |
 | UGC videos shipped | 2 (Phase 2+) | | |
-| Reddit replies that earned DMs | 3 | | |
 | Posts shipped from quotes | 1 (Phase 2+) | | |
 
 ## Color Rules
@@ -38,8 +54,8 @@ Friday.
 - **Yellow** = within 50% of target.
 - **Red** = less than 50% of target.
 
-If you see ≥3 yellows or ≥1 red, **next Monday's first block** is the one
-that scored worst. No exceptions.
+If you see ≥3 yellows or ≥1 red on **conversation or quote rows**, **next
+Monday's first block** is DMs, not leads or UGC. No exceptions.
 
 ## Daily Mini-Dashboard
 
@@ -47,11 +63,16 @@ Update at end of each weekday:
 
 | Metric | Today |
 |---|---|
+| Two-way DM conversations | |
+| Verbatim quotes captured | |
+| Seller vs display tags | |
+| Real CardSnap scans | |
 | Leads added | |
 | Touches posted | |
-| Conversations | |
-| Quotes captured | |
 | One thing learned | |
+
+If quotes = 0 for two days in a row, stop adding leads. Open DMs on Day 1
+threads first.
 
 If "one thing learned" is blank, the day did not produce data. Tomorrow
 needs more conversations, not more research.
@@ -78,9 +99,11 @@ If for **two weeks in a row** the dashboard shows:
 - 0 new grading-regret quotes, **AND**
 - A new niche keeps showing up in your notes
 
-Open [07 Focus Filter](/okr/07-focus-filter) immediately. Likely fix is
-**switch segment within card grading** (sport → Pokémon → TCG), not
-switch product entirely.
+Open [07 Focus Filter](/okr/07-focus-filter) immediately.
+
+**Two-segment rule:** After 30 conversations across **two** segments (e.g.
+sports + Pokémon), if zero validated pay signal → **kill the monetization
+thesis**. Do not hunt a third segment.
 
 ## Kill Rule Reminder
 

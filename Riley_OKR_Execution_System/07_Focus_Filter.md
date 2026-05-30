@@ -35,6 +35,14 @@ seconds, the answer is **no**.
 | "Let me redesign the landing page." | You have weak Pro conversion from weak traffic. | Post 10 replies instead. |
 | "Let me add photo scanning now." | Phase 1 hasn't confirmed text ROI is enough. | Ship SEO pages instead. |
 | "Let me try TikTok before Reddit works." | Reddit hasn't been worked for 100 replies. | Hit 100 first. |
+| "Let me render UGC before I have 5 quotes." | Comfortable output vs uncomfortable signal. | 5 verbatim quotes first. |
+
+## Two-Segment Monetization Kill (Opus rule)
+
+After **30 conversations across two segments** (e.g. sports + Pokémon), if
+**zero validated pay signal** (pack intent, Pro, or purchase per dashboard
+rules) → **kill the monetization thesis**. Do not open a third segment to
+avoid the answer.
 
 ## Niche-Switch Override (read this carefully)
 
